@@ -11,7 +11,7 @@ authors:
 version: "1.4.0"
 date-released: "2026-11-30"
 license: MIT
-doi: "10.5281/zenodo.20697775"
+doi: "10.5281/zenodo.20697774"
 repository-code: "https://github.com/autism-researcher/online-recalibration-fca"
 preferred-citation:
   type: article
