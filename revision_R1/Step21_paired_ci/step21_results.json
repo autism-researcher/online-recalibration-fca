@@ -1,0 +1,50 @@
+{
+ "source": "/mnt/user-data/uploads/RESS_JRESS-D-26-07685/5_Revision_runs/Step01_gamma_sweep/step01_results.json",
+ "n_segments": 547,
+ "n_boot": 2000,
+ "seed": 0,
+ "trailing": {
+  "online_mean": 0.4126736607655364,
+  "online_ci": [
+   0.4018389300212325,
+   0.422784506402488
+  ],
+  "clamp_mean": 0.14326490049864346,
+  "clamp_ci": [
+   0.1396018927415937,
+   0.14667294850093404
+  ],
+  "diff_mean": 0.2694087602668929,
+  "diff_ci": [
+   0.2600893739451867,
+   0.2783470194511598
+  ],
+  "diff_ci_corpus_stratified": [
+   0.2649899975232641,
+   0.2738732161000325
+  ],
+  "segments_clamp_lower": 547
+ },
+ "centered": {
+  "online_mean": 0.3816346608664764,
+  "online_ci": [
+   0.3709807955527459,
+   0.3916312458570043
+  ],
+  "clamp_mean": 0.11786486761834966,
+  "clamp_ci": [
+   0.11492645500267427,
+   0.12078045877745751
+  ],
+  "diff_mean": 0.2637697932481267,
+  "diff_ci": [
+   0.255190585086414,
+   0.2722732716184584
+  ],
+  "diff_ci_corpus_stratified": [
+   0.2599273433707968,
+   0.2675061546181484
+  ],
+  "segments_clamp_lower": 546
+ }
+}

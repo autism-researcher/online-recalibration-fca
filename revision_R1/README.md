@@ -27,6 +27,8 @@ the corresponding author on request).
 | Step18_lockup | lock-up mechanism from the logged runs | Sec 6.6, Fig. 6 |
 | Step19_recovery | boundary rise and recovery around danger episodes | Sec 6.2, Table 6 |
 | Step20_independent_check | re-implementation that does not import the pipeline or harness | verification |
+| Step21_paired_ci | paired bootstrap of the clamp-vs-online reduction in mean-max under-protection | Sec 5.4, Sec 6.2 |
+| Step22_quantile_ties | quantile convention and ties at the (1 - tau) quantile (reads the per-step streams) | Sec 5.4 |
 
 ## Running an offline step
 From inside the step folder, with Python 3 and numpy, and the per-step streams (not distributed)
