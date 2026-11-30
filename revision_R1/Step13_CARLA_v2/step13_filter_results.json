@@ -1,0 +1,716 @@
+{
+ "lead_brake_full": {
+  "B0": {
+   "unfiltered": 0.19293554358888804,
+   "min-on 0.5 s": 0.19292648235063706,
+   "moving avg 0.55 s": 0.19287863723936702
+  },
+  "all": {
+   "arms": {
+    "online|unfiltered": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 14.019483274250952,
+     "ttc1": 6.463588566638756,
+     "pre": 0.1,
+     "brakes": 19.0
+    },
+    "online|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttc1": 8.0,
+     "pre": 0.653125,
+     "brakes": 25.5
+    },
+    "online|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttc1": 8.0,
+     "pre": 0.6625,
+     "brakes": 24.0
+    },
+    "clamp|unfiltered": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttc1": 3.6424141721084413,
+     "pre": 0.09375,
+     "brakes": 11.0
+    },
+    "clamp|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttc1": 4.172194120477272,
+     "pre": 0.17812499999999998,
+     "brakes": 4.0
+    },
+    "clamp|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttc1": 4.009586421630303,
+     "pre": 0.2,
+     "brakes": 4.0
+    }
+   },
+   "tests": {
+    "online min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "online moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "clamp min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both min-on 0.5 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both moving avg 0.55 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "lead_brake_exo": {
+  "B0": {
+   "unfiltered": 0.17814845481409178,
+   "min-on 0.5 s": 0.17814421616104262,
+   "moving avg 0.55 s": 0.17814604393419184
+  },
+  "all": {
+   "arms": {
+    "online|unfiltered": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 13.948168278689781,
+     "ttc1": 8.0,
+     "pre": 0.1,
+     "brakes": 29.0
+    },
+    "online|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttc1": 8.0,
+     "pre": 0.8375,
+     "brakes": 8.0
+    },
+    "online|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttc1": 8.0,
+     "pre": 0.88125,
+     "brakes": 9.0
+    },
+    "clamp|unfiltered": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttc1": 8.0,
+     "pre": 0.1,
+     "brakes": 23.0
+    },
+    "clamp|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttc1": 8.0,
+     "pre": 0.8375,
+     "brakes": 8.0
+    },
+    "clamp|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttc1": 8.0,
+     "pre": 0.88125,
+     "brakes": 9.0
+    }
+   },
+   "tests": {
+    "online min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "online moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "clamp min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both min-on 0.5 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both moving avg 0.55 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "cut_in_full": {
+  "B0": {
+   "unfiltered": 0.06077174837940286,
+   "min-on 0.5 s": 0.0608059019101576,
+   "moving avg 0.55 s": 0.06094043886642591
+  },
+  "all": {
+   "arms": {
+    "online|unfiltered": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 12.532150371084732,
+     "ttc1": 0.6612047729106936,
+     "pre": 0.11049723756906077,
+     "brakes": 18.5
+    },
+    "online|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.6725,
+     "brakes": 27.0
+    },
+    "online|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.7075,
+     "brakes": 26.0
+    },
+    "clamp|unfiltered": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.3925,
+     "brakes": 77.0
+    },
+    "clamp|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.73,
+     "brakes": 26.0
+    },
+    "clamp|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.745,
+     "brakes": 24.0
+    }
+   },
+   "tests": {
+    "online min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "online moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "clamp min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both min-on 0.5 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both moving avg 0.55 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "cut_in_exo": {
+  "B0": {
+   "unfiltered": 0.044837726107371786,
+   "min-on 0.5 s": 0.0448306157599326,
+   "moving avg 0.55 s": 0.044828510493498196
+  },
+  "all": {
+   "arms": {
+    "online|unfiltered": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 12.825009667119417,
+     "ttc1": 0.6602603664100724,
+     "pre": 0.11494252873563218,
+     "brakes": 26.0
+    },
+    "online|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 1.0,
+     "brakes": 4.0
+    },
+    "online|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 1.0,
+     "brakes": 2.0
+    },
+    "clamp|unfiltered": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttc1": 0.6558434282062975,
+     "pre": 0.11527473257590858,
+     "brakes": 24.0
+    },
+    "clamp|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 1.0,
+     "brakes": 4.0
+    },
+    "clamp|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 1.0,
+     "brakes": 2.0
+    }
+   },
+   "tests": {
+    "online min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "online moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "clamp min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both min-on 0.5 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both moving avg 0.55 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "crossing_full": {
+  "B0": {
+   "unfiltered": 0.059626334308343944,
+   "min-on 0.5 s": 0.05963021638147153,
+   "moving avg 0.55 s": 0.05983344366503394
+  },
+  "all": {
+   "arms": {
+    "online|unfiltered": {
+     "coll": 11,
+     "reached": 40,
+     "imp": 14.02959828182684,
+     "ttc1": 1.7160901316597514,
+     "pre": 0.09809337134711332,
+     "brakes": 25.0
+    },
+    "online|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.67,
+     "brakes": 26.0
+    },
+    "online|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.70875,
+     "brakes": 25.5
+    },
+    "clamp|unfiltered": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.3775,
+     "brakes": 74.0
+    },
+    "clamp|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.71625,
+     "brakes": 26.0
+    },
+    "clamp|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.74125,
+     "brakes": 24.0
+    }
+   },
+   "tests": {
+    "online min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 11,
+     "p": 0.0009765625
+    },
+    "online moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 11,
+     "p": 0.0009765625
+    },
+    "clamp min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both min-on 0.5 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both moving avg 0.55 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  },
+  "valid": {
+   "arms": {
+    "online|unfiltered": {
+     "coll": 10,
+     "reached": 39,
+     "imp": 14.03633445273062,
+     "ttc1": 1.7181529702513774,
+     "pre": 0.0972972972972973,
+     "brakes": 24
+    },
+    "online|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.67,
+     "brakes": 26
+    },
+    "online|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.705,
+     "brakes": 26
+    },
+    "clamp|unfiltered": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.3775,
+     "brakes": 74
+    },
+    "clamp|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.72,
+     "brakes": 26
+    },
+    "clamp|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 0.7425,
+     "brakes": 24
+    }
+   },
+   "tests": {
+    "online min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 10,
+     "p": 0.001953125
+    },
+    "online moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 10,
+     "p": 0.001953125
+    },
+    "clamp min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both min-on 0.5 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both moving avg 0.55 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "crossing_exo": {
+  "B0": {
+   "unfiltered": 0.043308714534243085,
+   "min-on 0.5 s": 0.04329227082982934,
+   "moving avg 0.55 s": 0.043314848523336655
+  },
+  "all": {
+   "arms": {
+    "online|unfiltered": {
+     "coll": 34,
+     "reached": 40,
+     "imp": 13.840768005395622,
+     "ttc1": 1.6868505124171276,
+     "pre": 0.1005586592178771,
+     "brakes": 29.0
+    },
+    "online|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 1.0,
+     "brakes": 4.0
+    },
+    "online|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 1.0,
+     "brakes": 2.0
+    },
+    "clamp|unfiltered": {
+     "coll": 1,
+     "reached": 40,
+     "imp": 8.322272476876151,
+     "ttc1": 1.701360902424649,
+     "pre": 0.1005586592178771,
+     "brakes": 23.5
+    },
+    "clamp|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 1,
+     "imp": null,
+     "ttc1": 2.246581468349781,
+     "pre": 1.0,
+     "brakes": 4.0
+    },
+    "clamp|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 1,
+     "imp": null,
+     "ttc1": 2.673752997500728,
+     "pre": 1.0,
+     "brakes": 2.0
+    }
+   },
+   "tests": {
+    "online min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 34,
+     "p": 1.1641532182693481e-10
+    },
+    "online moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 34,
+     "p": 1.1641532182693481e-10
+    },
+    "clamp min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 1,
+     "p": 1.0
+    },
+    "clamp moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 1,
+     "p": 1.0
+    },
+    "clamp vs online, both min-on 0.5 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both moving avg 0.55 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  },
+  "valid": {
+   "arms": {
+    "online|unfiltered": {
+     "coll": 33,
+     "reached": 39,
+     "imp": 13.845354220327277,
+     "ttc1": 1.6879621591042602,
+     "pre": 0.1005586592178771,
+     "brakes": 28
+    },
+    "online|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 1.0,
+     "brakes": 4
+    },
+    "online|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttc1": null,
+     "pre": 1.0,
+     "brakes": 2
+    },
+    "clamp|unfiltered": {
+     "coll": 0,
+     "reached": 39,
+     "imp": null,
+     "ttc1": 1.7023457522195178,
+     "pre": 0.1005586592178771,
+     "brakes": 23
+    },
+    "clamp|min-on 0.5 s": {
+     "coll": 0,
+     "reached": 1,
+     "imp": null,
+     "ttc1": 2.246581468349781,
+     "pre": 1.0,
+     "brakes": 4
+    },
+    "clamp|moving avg 0.55 s": {
+     "coll": 0,
+     "reached": 1,
+     "imp": null,
+     "ttc1": 2.673752997500728,
+     "pre": 1.0,
+     "brakes": 2
+    }
+   },
+   "tests": {
+    "online min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 33,
+     "p": 2.3283064365386963e-10
+    },
+    "online moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 33,
+     "p": 2.3283064365386963e-10
+    },
+    "clamp min-on 0.5 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp moving avg 0.55 s vs unfiltered": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both min-on 0.5 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both moving avg 0.55 s": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ }
+}

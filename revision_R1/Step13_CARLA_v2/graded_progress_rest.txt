@@ -1,0 +1,6 @@
+START REST Fri 11/27/2026 20:26:18.09 
+gradrl cut full done 20:32:36.18 
+gradrl cut exo done 20:38:46.36 
+gradrl cross full done 20:45:57.74 
+gradrl cross exo done 20:53:00.10 
+END Fri 11/27/2026 20:53:00.12 

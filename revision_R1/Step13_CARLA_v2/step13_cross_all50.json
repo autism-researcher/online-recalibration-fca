@@ -1,0 +1,217 @@
+{
+ "A": {
+  "n_seeds": 50,
+  "none": {
+   "n": 50,
+   "coll": 40,
+   "reached": 40,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": [
+    24
+   ]
+  },
+  "fixed": {
+   "n": 50,
+   "coll": 1,
+   "reached": 13,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": [
+    24
+   ]
+  },
+  "online": {
+   "n": 50,
+   "coll": 11,
+   "reached": 40,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": [
+    24
+   ]
+  },
+  "clamp": {
+   "n": 50,
+   "coll": 0,
+   "reached": 0,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": []
+  },
+  "aeb": {
+   "n": 50,
+   "coll": 1,
+   "reached": 40,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": [
+    24
+   ]
+  },
+  "mcnemar_recorded": {
+   "clamp_only": 0,
+   "online_only": 11,
+   "p": 0.0009765625
+  },
+  "mcnemar_worstcase": {
+   "clamp_only": 11,
+   "online_only": 10,
+   "p": 1.0
+  }
+ },
+ "B": {
+  "n_seeds": 50,
+  "none": {
+   "n": 50,
+   "coll": 40,
+   "reached": 40,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": [
+    24
+   ]
+  },
+  "fixed": {
+   "n": 50,
+   "coll": 1,
+   "reached": 14,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": [
+    24
+   ]
+  },
+  "online": {
+   "n": 50,
+   "coll": 15,
+   "reached": 40,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": [
+    24
+   ]
+  },
+  "clamp": {
+   "n": 50,
+   "coll": 0,
+   "reached": 0,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": []
+  },
+  "aeb": {
+   "n": 50,
+   "coll": 1,
+   "reached": 40,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": [
+    24
+   ]
+  },
+  "mcnemar_recorded": {
+   "clamp_only": 0,
+   "online_only": 15,
+   "p": 6.103515625e-05
+  },
+  "mcnemar_worstcase": {
+   "clamp_only": 11,
+   "online_only": 14,
+   "p": 0.6900379657745361
+  }
+ },
+ "A_exo": {
+  "n_seeds": 50,
+  "none": {
+   "n": 50,
+   "coll": 40,
+   "reached": 40,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": [
+    24
+   ]
+  },
+  "fixed": {
+   "n": 50,
+   "coll": 1,
+   "reached": 27,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": [
+    24
+   ]
+  },
+  "online": {
+   "n": 50,
+   "coll": 34,
+   "reached": 40,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": [
+    24
+   ]
+  },
+  "clamp": {
+   "n": 50,
+   "coll": 1,
+   "reached": 40,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": [
+    24
+   ]
+  },
+  "aeb": {
+   "n": 50,
+   "coll": 1,
+   "reached": 40,
+   "status": {
+    "ok": 48,
+    "hazard_spawn_failed": 2
+   },
+   "coll_invalid": [
+    24
+   ]
+  },
+  "mcnemar_recorded": {
+   "clamp_only": 0,
+   "online_only": 33,
+   "p": 2.3283064365386963e-10
+  },
+  "mcnemar_worstcase": {
+   "clamp_only": 11,
+   "online_only": 33,
+   "p": 0.0012600338162656044
+  }
+ }
+}

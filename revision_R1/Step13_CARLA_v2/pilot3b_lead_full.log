@@ -1,0 +1,22 @@
+Already on map Carla/Maps/Town04; reusing it.
+config sha256 65cee34b6b76dc0c
+calibration drive seed 1000 point 194: 400 samples, p90 0.1848
+calibration drive seed 1001 point 169: 400 samples, p90 0.1962
+calibration drive seed 1002 point 79: 400 samples, p90 0.1980
+B0 = 0.1929 from 1200 samples
+seed  0 none   collision                          geo_t=9.650000000000002 sensor_t=9.65 a_req=4.2 pre_rate=0.0 dev=0.012 (13s)
+seed  0 fixed  no_collision                       geo_t=None sensor_t=None a_req=4.2 pre_rate=0.0 dev=0.012 (21s)
+seed  0 online collision                          geo_t=9.94 sensor_t=9.9 a_req=3.16 pre_rate=0.10625 dev=0.012 (13s)
+seed  0 clamp  no_collision                       geo_t=None sensor_t=None a_req=1.43 pre_rate=0.075 dev=0.012 (21s)
+seed  0 aeb    no_collision                       geo_t=None sensor_t=None a_req=4.2 pre_rate=0.0 dev=0.012 (21s)
+seed  1 none   collision                          geo_t=9.83 sensor_t=9.8 a_req=3.84 pre_rate=0.0 dev=0.014 (9s)
+seed  1 fixed  no_collision                       geo_t=None sensor_t=None a_req=3.84 pre_rate=0.0 dev=0.015 (15s)
+seed  1 online collision                          geo_t=10.100000000000001 sensor_t=10.05 a_req=2.87 pre_rate=0.10625 dev=0.015 (9s)
+seed  1 clamp  no_collision                       geo_t=None sensor_t=None a_req=1.68 pre_rate=0.025 dev=0.014 (15s)
+seed  1 aeb    no_collision                       geo_t=None sensor_t=None a_req=3.84 pre_rate=0.0 dev=0.015 (15s)
+seed  2 none   collision                          geo_t=9.600000000000001 sensor_t=9.55 a_req=4.35 pre_rate=0.0 dev=0.016 (8s)
+seed  2 fixed  no_collision                       geo_t=None sensor_t=None a_req=4.35 pre_rate=0.0 dev=0.017 (13s)
+seed  2 online collision                          geo_t=9.850000000000001 sensor_t=9.850000000000001 a_req=3.34 pre_rate=0.10625 dev=0.016 (8s)
+seed  2 clamp  no_collision                       geo_t=None sensor_t=None a_req=1.75 pre_rate=0.03125 dev=0.016 (13s)
+seed  2 aeb    no_collision                       geo_t=None sensor_t=None a_req=4.35 pre_rate=0.0 dev=0.016 (13s)
+wrote pilot3b_lead_A_summary.csv, pilot3b_lead_A_ticks.csv, pilot3b_lead_A_config.json, pilot3b_lead_A_calib.json

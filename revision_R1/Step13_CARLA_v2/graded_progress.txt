@@ -1,0 +1,14 @@
+START Fri 11/27/2026 17:30:35.15 
+grad lead full done 17:36:12.32 
+grad lead exo done 17:41:25.16 
+grad cut full done 17:46:40.58 
+grad cut exo done 17:51:54.94 
+grad cross full done 17:58:57.68 
+grad cross exo done 18:05:29.32 
+gradrl lead full done 18:11:03.37 
+gradrl lead exo done 18:16:51.90 
+gradrl cut full done 18:16:52.24 
+gradrl cut exo done 18:16:52.62 
+gradrl cross full done 18:16:53.04 
+gradrl cross exo done 18:16:53.37 
+END Fri 11/27/2026 18:16:53.38 

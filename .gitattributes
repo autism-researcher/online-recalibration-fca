@@ -2,3 +2,6 @@
 # on every platform (no line-ending conversion).
 scripts/final/*.py text eol=lf
 scripts/final/carla_weights.json -text
+
+# Revision files: keep byte-identical (SHA-256 recorded in each step folder)
+revision_R1/** -text

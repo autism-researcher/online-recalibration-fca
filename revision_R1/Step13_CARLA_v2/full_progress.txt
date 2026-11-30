@@ -1,0 +1,11 @@
+START Thu 11/26/2026 19:08:52.63 
+lead A done 19:17:45.84 
+cut A done 19:25:51.64 
+lead A exo done 19:33:48.71 
+cut A exo done 19:41:49.27 
+lead B done 19:50:47.08 
+cut B done 20:00:13.36 
+cross A done 20:12:24.12 
+cross A exo done 20:24:41.90 
+cross B done 20:37:09.24 
+END Thu 11/26/2026 20:37:09.25 

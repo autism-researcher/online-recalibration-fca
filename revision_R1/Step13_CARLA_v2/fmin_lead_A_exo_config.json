@@ -1,0 +1,80 @@
+{
+ "CFG": {
+  "AEB_TTC": 2.0,
+  "CALIB_AMP": [
+   0.7,
+   0.7
+  ],
+  "CALIB_PER": [
+   6.0,
+   11.0
+  ],
+  "CALIB_SEED0": 1000,
+  "CLOSE_MIN": 0.5,
+  "CRUISE_FF": 0.5,
+  "CRUISE_KI": 0.2,
+  "CRUISE_KP": 0.5,
+  "CUT_GAP_ENTRY": 3.9,
+  "CUT_TLC": 2.0,
+  "CUT_V": 8.33,
+  "DECEL_MIN_V": 1.0,
+  "DECEL_WIN_S": 0.25,
+  "DETECT_TOL_TICKS": 2,
+  "DT": 0.05,
+  "EGO_BP": "vehicle.tesla.model3",
+  "EPISODE_S": 20.0,
+  "FILTER": {
+   "ma_ticks": 11,
+   "minon_ticks": 10,
+   "mode": "minon"
+  },
+  "GAMMA": 0.05,
+  "HARD_BRAKE": 1.0,
+  "HAZ_BP": "vehicle.tesla.model3",
+  "HOLD_GAP": 10.0,
+  "HOLD_RECENT_S": 1.0,
+  "HOLD_V": 0.1,
+  "INPATH_MARGIN": 0.5,
+  "JERK_TAU": 0.4,
+  "JIT_GAP": 1.0,
+  "JIT_V": 0.1388888888888889,
+  "LEAD_A": 8.0,
+  "LEAD_GAP0": 12.0,
+  "LOOKAHEAD_M": 6.0,
+  "MARGIN": 0.02,
+  "N_CALIB": 3,
+  "PED_A": 2.4,
+  "PED_AREQ": 4.0,
+  "PED_HALF_NOM": 0.34,
+  "PED_OUT": 1.0,
+  "PED_V": 1.6,
+  "POST_CONTACT_S": 1.0,
+  "RESOLVE_S": 0.0,
+  "RISK_MODE": "exo",
+  "SETTLE_S": 2.0,
+  "SLOW": 2500,
+  "SUBSTEPS": 10,
+  "TAU": 0.1,
+  "TOWN": {
+   "crossing": "Town01",
+   "cut_in": "Town04",
+   "lead_brake": "Town04"
+  },
+  "TRACK_K": 5.0,
+  "T_E": 8.0,
+  "UPSTREAM_M": 167.0,
+  "V_EGO": 13.89,
+  "WARMUP_S": 4.0,
+  "YAW_K": 10.0
+ },
+ "arms": [
+  "online",
+  "clamp"
+ ],
+ "replicate": "A",
+ "scan": "event_scan_Town04.json",
+ "scan_sha256": "a968d724a9cceb3edee1ad9dd130743aff610cd088c251afff29605b3ab37cbc",
+ "scenario": "lead_brake",
+ "script_sha256": "e0b89cd2acdb382c74742bc566f280ff01a16df26a4cb077853b666fd79a458a",
+ "seeds": "0-49"
+}

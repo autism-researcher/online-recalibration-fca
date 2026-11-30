@@ -1,0 +1,196 @@
+547 segments
+  50/547 (22s)
+  100/547 (38s)
+  150/547 (56s)
+  200/547 (74s)
+  250/547 (94s)
+  300/547 (112s)
+  350/547 (131s)
+  400/547 (148s)
+  450/547 (166s)
+  500/547 (183s)
+SELF-CHECK PASSED: fixed/online/clamp reproduce the submitted rates and TTC/DRAC episode counts on all 547 segments
+{
+ "fixed": {
+  "realized_rate": 0.176,
+  "switches_per_min": 19.75,
+  "on_runs": 107035,
+  "on_run_median_s_median_over_segments": 0.3,
+  "share_on_runs_below_0.5s": 0.589,
+  "on_run_hist_s_bins": "[0,0.25) [0.25,0.5) [0.5,1) [1,2) [2,5) [5,inf)",
+  "on_run_hist": [
+   40747,
+   22277,
+   17873,
+   12863,
+   9588,
+   3687
+  ],
+  "ep": {
+   "TTC<1.5s": {
+    "multi": 4405,
+    "switches_per_episode": 0.02,
+    "share_reengaged": 0.002,
+    "released": 0.01
+   },
+   "DRAC>3.4": {
+    "multi": 4763,
+    "switches_per_episode": 0.05,
+    "share_reengaged": 0.003,
+    "released": 0.017
+   }
+  }
+ },
+ "online": {
+  "realized_rate": 0.1,
+  "switches_per_min": 107.21,
+  "on_runs": 577720,
+  "on_run_median_s_median_over_segments": 0.1,
+  "share_on_runs_below_0.5s": 0.987,
+  "on_run_hist_s_bins": "[0,0.25) [0.25,0.5) [0.5,1) [1,2) [2,5) [5,inf)",
+  "on_run_hist": [
+   546064,
+   24425,
+   5594,
+   1637,
+   0,
+   0
+  ],
+  "ep": {
+   "TTC<1.5s": {
+    "multi": 4405,
+    "switches_per_episode": 0.64,
+    "share_reengaged": 0.096,
+    "released": 0.421
+   },
+   "DRAC>3.4": {
+    "multi": 4763,
+    "switches_per_episode": 0.55,
+    "share_reengaged": 0.071,
+    "released": 0.355
+   }
+  }
+ },
+ "online_g0.002": {
+  "realized_rate": 0.1,
+  "switches_per_min": 32.65,
+  "on_runs": 176381,
+  "on_run_median_s_median_over_segments": 0.3,
+  "share_on_runs_below_0.5s": 0.799,
+  "on_run_hist_s_bins": "[0,0.25) [0.25,0.5) [0.5,1) [1,2) [2,5) [5,inf)",
+  "on_run_hist": [
+   115808,
+   25205,
+   18148,
+   10761,
+   6102,
+   357
+  ],
+  "ep": {
+   "TTC<1.5s": {
+    "multi": 4405,
+    "switches_per_episode": 0.03,
+    "share_reengaged": 0.002,
+    "released": 0.014
+   },
+   "DRAC>3.4": {
+    "multi": 4763,
+    "switches_per_episode": 0.06,
+    "share_reengaged": 0.004,
+    "released": 0.023
+   }
+  }
+ },
+ "clamp": {
+  "realized_rate": 0.138,
+  "switches_per_min": 85.65,
+  "on_runs": 461776,
+  "on_run_median_s_median_over_segments": 0.1,
+  "share_on_runs_below_0.5s": 0.938,
+  "on_run_hist_s_bins": "[0,0.25) [0.25,0.5) [0.5,1) [1,2) [2,5) [5,inf)",
+  "on_run_hist": [
+   407513,
+   25546,
+   13564,
+   8597,
+   5698,
+   858
+  ],
+  "ep": {
+   "TTC<1.5s": {
+    "multi": 4405,
+    "switches_per_episode": 0.02,
+    "share_reengaged": 0.002,
+    "released": 0.015
+   },
+   "DRAC>3.4": {
+    "multi": 4763,
+    "switches_per_episode": 0.06,
+    "share_reengaged": 0.004,
+    "released": 0.025
+   }
+  }
+ },
+ "cp_batch_k0.5": {
+  "realized_rate": 0.08,
+  "switches_per_min": 15.3,
+  "on_runs": 82376,
+  "on_run_median_s_median_over_segments": 0.3,
+  "share_on_runs_below_0.5s": 0.627,
+  "on_run_hist_s_bins": "[0,0.25) [0.25,0.5) [0.5,1) [1,2) [2,5) [5,inf)",
+  "on_run_hist": [
+   34477,
+   17145,
+   13944,
+   9455,
+   6603,
+   752
+  ],
+  "ep": {
+   "TTC<1.5s": {
+    "multi": 4405,
+    "switches_per_episode": 0.03,
+    "share_reengaged": 0.003,
+    "released": 0.015
+   },
+   "DRAC>3.4": {
+    "multi": 4763,
+    "switches_per_episode": 0.06,
+    "share_reengaged": 0.005,
+    "released": 0.021
+   }
+  }
+ },
+ "cp_batch_k0.25": {
+  "realized_rate": 0.122,
+  "switches_per_min": 20.69,
+  "on_runs": 111896,
+  "on_run_median_s_median_over_segments": 0.3,
+  "share_on_runs_below_0.5s": 0.635,
+  "on_run_hist_s_bins": "[0,0.25) [0.25,0.5) [0.5,1) [1,2) [2,5) [5,inf)",
+  "on_run_hist": [
+   46957,
+   24101,
+   18886,
+   12081,
+   8686,
+   1185
+  ],
+  "ep": {
+   "TTC<1.5s": {
+    "multi": 4405,
+    "switches_per_episode": 0.03,
+    "share_reengaged": 0.003,
+    "released": 0.013
+   },
+   "DRAC>3.4": {
+    "multi": 4763,
+    "switches_per_episode": 0.06,
+    "share_reengaged": 0.004,
+    "released": 0.019
+   }
+  }
+ },
+ "minutes_total": 10728.0
+}
+done in 200s -> step17_results.json

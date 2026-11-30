@@ -1,0 +1,12 @@
+START Fri 11/27/2026  6:19:17.21 
+minon cut full done  6:24:01.00 
+minon cut exo done  6:28:05.82 
+minon cross full done  6:32:58.43 
+minon cross exo done  6:37:41.85 
+ma lead full done  6:42:02.11 
+ma lead exo done  6:46:14.96 
+ma cut full done  6:50:32.31 
+ma cut exo done  6:54:46.36 
+ma cross full done  6:59:39.12 
+ma cross exo done  7:04:25.44 
+END Fri 11/27/2026  7:04:25.45 

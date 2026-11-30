@@ -1,8 +1,14 @@
-# A Safety Clamp for Adaptive Forward-Collision Avoidance in Intelligent Vehicles
+# Online Recalibration of Forward-Collision Supervisors: Mid-Conflict Release and a Safety Clamp
 
-Code, derived results and figures for the paper *A Safety Clamp for Adaptive
-Forward-Collision Avoidance in Intelligent Vehicles* by M. B. Hossain, M. A. S. Kamal
-and K. Yamada (submitted to *Transportation Research Part C: Emerging Technologies*, 2026).
+Code, derived results and figures for the paper *Online Recalibration of Forward-Collision
+Supervisors: Mid-Conflict Release and a Safety Clamp* by M. B. Hossain, M. A. S. Kamal and
+K. Yamada (under revision at *Reliability Engineering & System Safety*, 2026; first version
+titled *A Safety Clamp for Adaptive Forward-Collision Avoidance in Intelligent Vehicles*).
+
+**Version 1.4.0** adds `revision_R1/`: the computations of the revision, including the CARLA
+conflict harness v2 (`revision_R1/Step13_CARLA_v2/carla_v2_scenarios.py`) and its per-episode
+results. See `revision_R1/README.md` for which folder produces which table. The closed-loop
+results in the revised paper come from the v2 harness, not from `carla/carla_conflict_scenarios.py`.
 
 A forward-collision-avoidance (FCA) supervisor intervenes when a bounded risk score
 exceeds a boundary calibrated to a target intervention rate. An online (adaptive
@@ -40,8 +46,9 @@ scripts/final/            analysis for the paper (all naturalistic tables and fi
   verify_streaming.py       equivalence and timing check of the streaming clamp
 results/final/causal/     results of the paper (causal features)
 results/final/offline/    comparison run with offline features (Section 6.4)
-carla/                    CARLA harnesses; carla_conflict_scenarios.py runs the scripted conflicts
-cs_{lead,cut,cross}_b.csv per-seed CARLA conflict outcomes used in the paper
+carla/                    CARLA harness v1 (first submission; superseded by revision_R1/Step13_CARLA_v2)
+cs_{lead,cut,cross}_b.csv per-seed CARLA outcomes of the v1 harness (first submission)
+revision_R1/              revision computations (v1.4.0); see revision_R1/README.md
 scripts/rerun_2026_09/    export of the compact per-step streams and the within-track check
 scripts/ngsim_denoise_sensitivity.py   NGSIM low-pass cutoff sweep (offline features)
 scripts/density_check.py               boundary-density estimate (Proposition 1 condition)

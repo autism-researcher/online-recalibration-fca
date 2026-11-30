@@ -1,0 +1,22 @@
+Already on map Carla/Maps/Town04; reusing it.
+config sha256 839596334b2ec146
+calibration drive seed 1000 point 194: 400 samples, p90 0.0449
+calibration drive seed 1001 point 169: 400 samples, p90 0.0439
+calibration drive seed 1002 point 79: 400 samples, p90 0.0457
+B0 = 0.0448 from 1200 samples
+seed  0 none   collision                          geo_t=9.250000000000002 sensor_t=9.3 a_req=3.96 pre_rate=0.0 dev=0.093 (13s)
+seed  0 fixed  no_collision                       geo_t=None sensor_t=None a_req=3.66 pre_rate=0.011560693641618497 dev=0.093 (21s)
+seed  0 online collision                          geo_t=9.71 sensor_t=9.75 a_req=3.53 pre_rate=0.11494252873563218 dev=0.094 (13s)
+seed  0 clamp  no_collision                       geo_t=None sensor_t=None a_req=3.53 pre_rate=0.11494252873563218 dev=0.094 (21s)
+seed  0 aeb    no_collision                       geo_t=None sensor_t=None a_req=3.66 pre_rate=0.011560693641618497 dev=0.093 (21s)
+seed  1 none   collision                          geo_t=9.200000000000001 sensor_t=9.25 a_req=3.43 pre_rate=0.0 dev=0.074 (9s)
+seed  1 fixed  no_collision                       geo_t=None sensor_t=None a_req=3.16 pre_rate=0.011695906432748537 dev=0.074 (16s)
+seed  1 online collision                          geo_t=9.645000000000001 sensor_t=9.65 a_req=3.66 pre_rate=0.11046511627906977 dev=0.073 (9s)
+seed  1 clamp  no_collision                       geo_t=None sensor_t=None a_req=3.67 pre_rate=0.11046511627906977 dev=0.073 (16s)
+seed  1 aeb    no_collision                       geo_t=None sensor_t=None a_req=3.16 pre_rate=0.011695906432748537 dev=0.074 (15s)
+seed  2 none   collision                          geo_t=9.09 sensor_t=9.15 a_req=4.17 pre_rate=0.0 dev=0.074 (8s)
+seed  2 fixed  no_collision                       geo_t=None sensor_t=None a_req=3.18 pre_rate=0.20113314447592068 dev=0.075 (13s)
+seed  2 online collision                          geo_t=9.53 sensor_t=9.55 a_req=3.26 pre_rate=0.11695906432748537 dev=0.075 (8s)
+seed  2 clamp  no_collision                       geo_t=None sensor_t=None a_req=3.45 pre_rate=0.20735785953177258 dev=0.075 (13s)
+seed  2 aeb    no_collision                       geo_t=None sensor_t=None a_req=3.47 pre_rate=0.01764705882352941 dev=0.074 (14s)
+wrote pilot3_cut_A_exo_summary.csv, pilot3_cut_A_exo_ticks.csv, pilot3_cut_A_exo_config.json, pilot3_cut_A_exo_calib.json

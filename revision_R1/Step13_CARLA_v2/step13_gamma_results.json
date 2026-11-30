@@ -1,0 +1,526 @@
+{
+ "lead_brake_full": {
+  "B0_frozen": 0.19293554358888804,
+  "B0_g0002": 0.19303301520346688,
+  "B0_equal": false,
+  "gamma_in_config": 0.002,
+  "all": {
+   "arms": {
+    "online g0.05": {
+     "coll": 50,
+     "reached": 50,
+     "pre": 0.1,
+     "imp": 14.019483274250952,
+     "rise": 0.33999999999999997
+    },
+    "clamp g0.05": {
+     "coll": 0,
+     "reached": 50,
+     "pre": 0.09375,
+     "imp": null,
+     "rise": 0.001575000000000007
+    },
+    "online g0.002": {
+     "coll": 0,
+     "reached": 50,
+     "pre": 0.2625,
+     "imp": null,
+     "rise": 0.06529999999999998
+    },
+    "clamp g0.002": {
+     "coll": 0,
+     "reached": 50,
+     "pre": 0.278125,
+     "imp": null,
+     "rise": 0.0016249999999999876
+    },
+    "none": {
+     "coll": 50,
+     "reached": 50,
+     "pre": 0.0,
+     "imp": 13.888188769158116,
+     "rise": null
+    }
+   },
+   "tests": {
+    "online g0.002 vs online g0.05": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "online g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online g0.002 vs clamp g0.002": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "lead_brake_exo": {
+  "B0_frozen": 0.17814845481409178,
+  "B0_g0002": 0.1780456162419921,
+  "B0_equal": false,
+  "gamma_in_config": 0.002,
+  "all": {
+   "arms": {
+    "online g0.05": {
+     "coll": 50,
+     "reached": 50,
+     "pre": 0.1,
+     "imp": 13.948168278689781,
+     "rise": 0.30500000000000005
+    },
+    "clamp g0.05": {
+     "coll": 0,
+     "reached": 50,
+     "pre": 0.1,
+     "imp": null,
+     "rise": 0.020029999999999992
+    },
+    "online g0.002": {
+     "coll": 0,
+     "reached": 50,
+     "pre": 0.09375,
+     "imp": null,
+     "rise": 0.0514
+    },
+    "clamp g0.002": {
+     "coll": 0,
+     "reached": 50,
+     "pre": 0.09375,
+     "imp": null,
+     "rise": 0.030029999999999987
+    },
+    "none": {
+     "coll": 50,
+     "reached": 50,
+     "pre": 0.0,
+     "imp": 13.888528422769202,
+     "rise": null
+    }
+   },
+   "tests": {
+    "online g0.002 vs online g0.05": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "online g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online g0.002 vs clamp g0.002": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "cut_in_full": {
+  "B0_frozen": 0.06077174837940286,
+  "B0_g0002": 0.06092939068467249,
+  "B0_equal": false,
+  "gamma_in_config": 0.002,
+  "all": {
+   "arms": {
+    "online g0.05": {
+     "coll": 50,
+     "reached": 50,
+     "pre": 0.11049723756906077,
+     "imp": 12.532150371084732,
+     "rise": 0.35
+    },
+    "clamp g0.05": {
+     "coll": 0,
+     "reached": 0,
+     "pre": 0.3925,
+     "imp": null,
+     "rise": null
+    },
+    "online g0.002": {
+     "coll": 0,
+     "reached": 0,
+     "pre": 0.23,
+     "imp": null,
+     "rise": null
+    },
+    "clamp g0.002": {
+     "coll": 0,
+     "reached": 0,
+     "pre": 0.39875000000000005,
+     "imp": null,
+     "rise": null
+    },
+    "none": {
+     "coll": 50,
+     "reached": 50,
+     "pre": 0.0,
+     "imp": 13.890770903131855,
+     "rise": null
+    }
+   },
+   "tests": {
+    "online g0.002 vs online g0.05": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "online g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online g0.002 vs clamp g0.002": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "cut_in_exo": {
+  "B0_frozen": 0.044837726107371786,
+  "B0_g0002": 0.04483195078473538,
+  "B0_equal": false,
+  "gamma_in_config": 0.002,
+  "all": {
+   "arms": {
+    "online g0.05": {
+     "coll": 50,
+     "reached": 50,
+     "pre": 0.11494252873563218,
+     "imp": 12.825009667119417,
+     "rise": 0.26
+    },
+    "clamp g0.05": {
+     "coll": 0,
+     "reached": 50,
+     "pre": 0.11527473257590858,
+     "imp": null,
+     "rise": 0.024235
+    },
+    "online g0.002": {
+     "coll": 0,
+     "reached": 50,
+     "pre": 0.11965909090909091,
+     "imp": null,
+     "rise": 0.0875
+    },
+    "clamp g0.002": {
+     "coll": 0,
+     "reached": 50,
+     "pre": 0.12,
+     "imp": null,
+     "rise": 0.041145
+    },
+    "none": {
+     "coll": 50,
+     "reached": 50,
+     "pre": 0.0,
+     "imp": 13.890777158281452,
+     "rise": null
+    }
+   },
+   "tests": {
+    "online g0.002 vs online g0.05": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "online g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online g0.002 vs clamp g0.002": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "crossing_full": {
+  "B0_frozen": 0.059626334308343944,
+  "B0_g0002": 0.05967379838814841,
+  "B0_equal": false,
+  "gamma_in_config": 0.002,
+  "all": {
+   "arms": {
+    "online g0.05": {
+     "coll": 11,
+     "reached": 40,
+     "pre": 0.09809337134711332,
+     "imp": 14.02959828182684,
+     "rise": 0.4525
+    },
+    "clamp g0.05": {
+     "coll": 0,
+     "reached": 0,
+     "pre": 0.3775,
+     "imp": null,
+     "rise": null
+    },
+    "online g0.002": {
+     "coll": 0,
+     "reached": 30,
+     "pre": 0.20124999999999998,
+     "imp": null,
+     "rise": 0.0693
+    },
+    "clamp g0.002": {
+     "coll": 0,
+     "reached": 0,
+     "pre": 0.385,
+     "imp": null,
+     "rise": null
+    },
+    "none": {
+     "coll": 40,
+     "reached": 40,
+     "pre": 0.0,
+     "imp": 13.891367753343264,
+     "rise": null
+    }
+   },
+   "tests": {
+    "online g0.002 vs online g0.05": {
+     "first_only": 0,
+     "second_only": 11,
+     "p": 0.0009765625
+    },
+    "online g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online g0.002 vs clamp g0.002": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  },
+  "valid": {
+   "arms": {
+    "online g0.05": {
+     "coll": 10,
+     "reached": 39,
+     "pre": 0.0972972972972973,
+     "imp": 14.03633445273062,
+     "rise": 0.45
+    },
+    "clamp g0.05": {
+     "coll": 0,
+     "reached": 0,
+     "pre": 0.3775,
+     "imp": null,
+     "rise": null
+    },
+    "online g0.002": {
+     "coll": 0,
+     "reached": 29,
+     "pre": 0.225,
+     "imp": null,
+     "rise": 0.07020000000000001
+    },
+    "clamp g0.002": {
+     "coll": 0,
+     "reached": 0,
+     "pre": 0.385,
+     "imp": null,
+     "rise": null
+    },
+    "none": {
+     "coll": 39,
+     "reached": 39,
+     "pre": 0.0,
+     "imp": 13.891380348392898,
+     "rise": null
+    }
+   },
+   "tests": {
+    "online g0.002 vs online g0.05": {
+     "first_only": 0,
+     "second_only": 10,
+     "p": 0.001953125
+    },
+    "online g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online g0.002 vs clamp g0.002": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "crossing_exo": {
+  "B0_frozen": 0.043308714534243085,
+  "B0_g0002": 0.043312350855465045,
+  "B0_equal": false,
+  "gamma_in_config": 0.002,
+  "all": {
+   "arms": {
+    "online g0.05": {
+     "coll": 34,
+     "reached": 40,
+     "pre": 0.1005586592178771,
+     "imp": 13.840768005395622,
+     "rise": 0.385
+    },
+    "clamp g0.05": {
+     "coll": 1,
+     "reached": 40,
+     "pre": 0.1005586592178771,
+     "imp": 8.322272476876151,
+     "rise": 0.007895000000000003
+    },
+    "online g0.002": {
+     "coll": 1,
+     "reached": 40,
+     "pre": 0.09809337134711332,
+     "imp": 8.105711133280506,
+     "rise": 0.0774
+    },
+    "clamp g0.002": {
+     "coll": 1,
+     "reached": 40,
+     "pre": 0.1005586592178771,
+     "imp": 8.792365502558225,
+     "rise": 0.022074999999999997
+    },
+    "none": {
+     "coll": 40,
+     "reached": 40,
+     "pre": 0.0,
+     "imp": 13.89124181619625,
+     "rise": null
+    }
+   },
+   "tests": {
+    "online g0.002 vs online g0.05": {
+     "first_only": 0,
+     "second_only": 33,
+     "p": 2.3283064365386963e-10
+    },
+    "online g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online g0.002 vs clamp g0.002": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  },
+  "valid": {
+   "arms": {
+    "online g0.05": {
+     "coll": 33,
+     "reached": 39,
+     "pre": 0.1005586592178771,
+     "imp": 13.845354220327277,
+     "rise": 0.385
+    },
+    "clamp g0.05": {
+     "coll": 0,
+     "reached": 39,
+     "pre": 0.1005586592178771,
+     "imp": null,
+     "rise": 0.005430000000000004
+    },
+    "online g0.002": {
+     "coll": 0,
+     "reached": 39,
+     "pre": 0.09782608695652174,
+     "imp": null,
+     "rise": 0.0774
+    },
+    "clamp g0.002": {
+     "coll": 0,
+     "reached": 39,
+     "pre": 0.09944751381215469,
+     "imp": null,
+     "rise": 0.02207
+    },
+    "none": {
+     "coll": 39,
+     "reached": 39,
+     "pre": 0.0,
+     "imp": 13.891242471714563,
+     "rise": null
+    }
+   },
+   "tests": {
+    "online g0.002 vs online g0.05": {
+     "first_only": 0,
+     "second_only": 33,
+     "p": 2.3283064365386963e-10
+    },
+    "online g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp g0.002 vs clamp g0.05": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online g0.002 vs clamp g0.002": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ }
+}

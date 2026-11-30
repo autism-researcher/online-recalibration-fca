@@ -1,0 +1,855 @@
+547 segments; gammas [0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2]
+  50/547 (11s)
+  100/547 (19s)
+  150/547 (30s)
+  200/547 (40s)
+  250/547 (52s)
+  300/547 (63s)
+  350/547 (75s)
+  400/547 (86s)
+  450/547 (99s)
+  500/547 (110s)
+SELF-CHECK PASSED: gamma=0.05 reproduces the submitted run on all 547 segments (counts exact; largest float difference 0, tolerance 1e-12)
+{
+ "0.002": {
+  "online": {
+   "rate_dev": 0.0401,
+   "meanmax_up_trailing": 0.098,
+   "meanmax_up_centered": 0.121,
+   "mean_up_trailing": 0.0086,
+   "mean_up_centered": 0.0139,
+   "realized_rate": 0.1,
+   "composite_missed": 0.038,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.017,
+     "episodes_missed": 0.008,
+     "released": 0.014,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 41,
+      "released": 60
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.013,
+     "episodes_missed": 0.005,
+     "released": 0.008,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 19,
+      "released": 24
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.031,
+     "episodes_missed": 0.013,
+     "released": 0.023,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 72,
+      "released": 109
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.022,
+     "episodes_missed": 0.008,
+     "released": 0.013,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 29,
+      "released": 39
+     }
+    }
+   }
+  },
+  "clamp": {
+   "rate_dev": 0.0597,
+   "meanmax_up_trailing": 0.139,
+   "meanmax_up_centered": 0.15,
+   "mean_up_trailing": 0.0186,
+   "mean_up_centered": 0.024,
+   "realized_rate": 0.102,
+   "composite_missed": 0.007,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.016,
+     "episodes_missed": 0.011,
+     "released": 0.011,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 57,
+      "released": 49
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.013,
+     "episodes_missed": 0.009,
+     "released": 0.004,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 33,
+      "released": 13
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.031,
+     "episodes_missed": 0.017,
+     "released": 0.019,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 94,
+      "released": 92
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.024,
+     "episodes_missed": 0.011,
+     "released": 0.011,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 43,
+      "released": 32
+     }
+    }
+   }
+  }
+ },
+ "0.005": {
+  "online": {
+   "rate_dev": 0.0233,
+   "meanmax_up_trailing": 0.156,
+   "meanmax_up_centered": 0.129,
+   "mean_up_trailing": 0.0124,
+   "mean_up_centered": 0.0121,
+   "realized_rate": 0.1,
+   "composite_missed": 0.126,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.041,
+     "episodes_missed": 0.015,
+     "released": 0.034,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 77,
+      "released": 150
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.037,
+     "episodes_missed": 0.016,
+     "released": 0.022,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 57,
+      "released": 66
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.045,
+     "episodes_missed": 0.02,
+     "released": 0.035,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 111,
+      "released": 166
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.03,
+     "episodes_missed": 0.011,
+     "released": 0.023,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 42,
+      "released": 70
+     }
+    }
+   }
+  },
+  "clamp": {
+   "rate_dev": 0.0539,
+   "meanmax_up_trailing": 0.138,
+   "meanmax_up_centered": 0.149,
+   "mean_up_trailing": 0.017,
+   "mean_up_centered": 0.0215,
+   "realized_rate": 0.106,
+   "composite_missed": 0.006,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.015,
+     "episodes_missed": 0.01,
+     "released": 0.011,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 52,
+      "released": 47
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.013,
+     "episodes_missed": 0.008,
+     "released": 0.005,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 29,
+      "released": 14
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.03,
+     "episodes_missed": 0.016,
+     "released": 0.018,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 89,
+      "released": 84
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.024,
+     "episodes_missed": 0.01,
+     "released": 0.012,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 39,
+      "released": 36
+     }
+    }
+   }
+  }
+ },
+ "0.01": {
+  "online": {
+   "rate_dev": 0.0138,
+   "meanmax_up_trailing": 0.22,
+   "meanmax_up_centered": 0.184,
+   "mean_up_trailing": 0.0162,
+   "mean_up_centered": 0.0135,
+   "realized_rate": 0.1,
+   "composite_missed": 0.234,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.071,
+     "episodes_missed": 0.024,
+     "released": 0.06,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 123,
+      "released": 265
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.061,
+     "episodes_missed": 0.023,
+     "released": 0.048,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 85,
+      "released": 142
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.063,
+     "episodes_missed": 0.025,
+     "released": 0.059,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 140,
+      "released": 281
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.038,
+     "episodes_missed": 0.011,
+     "released": 0.037,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 41,
+      "released": 113
+     }
+    }
+   }
+  },
+  "clamp": {
+   "rate_dev": 0.046,
+   "meanmax_up_trailing": 0.129,
+   "meanmax_up_centered": 0.137,
+   "mean_up_trailing": 0.0117,
+   "mean_up_centered": 0.0157,
+   "realized_rate": 0.115,
+   "composite_missed": 0.006,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.013,
+     "episodes_missed": 0.007,
+     "released": 0.011,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 36,
+      "released": 48
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.011,
+     "episodes_missed": 0.006,
+     "released": 0.005,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 22,
+      "released": 16
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.028,
+     "episodes_missed": 0.013,
+     "released": 0.018,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 72,
+      "released": 87
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.021,
+     "episodes_missed": 0.008,
+     "released": 0.011,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 32,
+      "released": 34
+     }
+    }
+   }
+  }
+ },
+ "0.02": {
+  "online": {
+   "rate_dev": 0.0077,
+   "meanmax_up_trailing": 0.293,
+   "meanmax_up_centered": 0.262,
+   "mean_up_trailing": 0.0184,
+   "mean_up_centered": 0.0153,
+   "realized_rate": 0.1,
+   "composite_missed": 0.383,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.111,
+     "episodes_missed": 0.026,
+     "released": 0.121,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 136,
+      "released": 531
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.09,
+     "episodes_missed": 0.03,
+     "released": 0.084,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 111,
+      "released": 248
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.095,
+     "episodes_missed": 0.028,
+     "released": 0.11,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 154,
+      "released": 523
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.056,
+     "episodes_missed": 0.01,
+     "released": 0.067,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 38,
+      "released": 205
+     }
+    }
+   }
+  },
+  "clamp": {
+   "rate_dev": 0.0393,
+   "meanmax_up_trailing": 0.135,
+   "meanmax_up_centered": 0.12,
+   "mean_up_trailing": 0.0103,
+   "mean_up_centered": 0.0109,
+   "realized_rate": 0.124,
+   "composite_missed": 0.006,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.012,
+     "episodes_missed": 0.005,
+     "released": 0.012,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 26,
+      "released": 51
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.01,
+     "episodes_missed": 0.005,
+     "released": 0.006,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 17,
+      "released": 17
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.026,
+     "episodes_missed": 0.009,
+     "released": 0.021,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 51,
+      "released": 98
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.019,
+     "episodes_missed": 0.005,
+     "released": 0.013,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 20,
+      "released": 40
+     }
+    }
+   }
+  }
+ },
+ "0.05": {
+  "online": {
+   "rate_dev": 0.0033,
+   "meanmax_up_trailing": 0.413,
+   "meanmax_up_centered": 0.382,
+   "mean_up_trailing": 0.0195,
+   "mean_up_centered": 0.0164,
+   "realized_rate": 0.1,
+   "composite_missed": 0.61,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.271,
+     "episodes_missed": 0.031,
+     "released": 0.421,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 158,
+      "released": 1855
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.202,
+     "episodes_missed": 0.033,
+     "released": 0.267,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 121,
+      "released": 790
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.223,
+     "episodes_missed": 0.033,
+     "released": 0.355,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 183,
+      "released": 1693
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.142,
+     "episodes_missed": 0.015,
+     "released": 0.184,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 59,
+      "released": 559
+     }
+    }
+   }
+  },
+  "clamp": {
+   "rate_dev": 0.0408,
+   "meanmax_up_trailing": 0.143,
+   "meanmax_up_centered": 0.118,
+   "mean_up_trailing": 0.0104,
+   "mean_up_centered": 0.009,
+   "realized_rate": 0.138,
+   "composite_missed": 0.006,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.013,
+     "episodes_missed": 0.004,
+     "released": 0.015,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 20,
+      "released": 64
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.01,
+     "episodes_missed": 0.003,
+     "released": 0.008,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 12,
+      "released": 25
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.026,
+     "episodes_missed": 0.007,
+     "released": 0.025,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 41,
+      "released": 119
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.019,
+     "episodes_missed": 0.003,
+     "released": 0.017,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 13,
+      "released": 52
+     }
+    }
+   }
+  }
+ },
+ "0.1": {
+  "online": {
+   "rate_dev": 0.0016,
+   "meanmax_up_trailing": 0.475,
+   "meanmax_up_centered": 0.442,
+   "mean_up_trailing": 0.0221,
+   "mean_up_centered": 0.0191,
+   "realized_rate": 0.1,
+   "composite_missed": 0.753,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.523,
+     "episodes_missed": 0.033,
+     "released": 0.754,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 172,
+      "released": 3323
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.426,
+     "episodes_missed": 0.033,
+     "released": 0.642,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 122,
+      "released": 1896
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.485,
+     "episodes_missed": 0.034,
+     "released": 0.756,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 191,
+      "released": 3601
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.34,
+     "episodes_missed": 0.014,
+     "released": 0.564,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 55,
+      "released": 1717
+     }
+    }
+   }
+  },
+  "clamp": {
+   "rate_dev": 0.0474,
+   "meanmax_up_trailing": 0.15,
+   "meanmax_up_centered": 0.129,
+   "mean_up_trailing": 0.0113,
+   "mean_up_centered": 0.01,
+   "realized_rate": 0.147,
+   "composite_missed": 0.006,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.014,
+     "episodes_missed": 0.003,
+     "released": 0.019,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 16,
+      "released": 83
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.011,
+     "episodes_missed": 0.003,
+     "released": 0.014,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 12,
+      "released": 40
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.027,
+     "episodes_missed": 0.005,
+     "released": 0.031,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 25,
+      "released": 147
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.019,
+     "episodes_missed": 0.002,
+     "released": 0.02,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 9,
+      "released": 61
+     }
+    }
+   }
+  }
+ },
+ "0.2": {
+  "online": {
+   "rate_dev": 0.0008,
+   "meanmax_up_trailing": 0.551,
+   "meanmax_up_centered": 0.522,
+   "mean_up_trailing": 0.0399,
+   "mean_up_centered": 0.0376,
+   "realized_rate": 0.1,
+   "composite_missed": 0.833,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.692,
+     "episodes_missed": 0.035,
+     "released": 0.916,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 180,
+      "released": 4037
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.627,
+     "episodes_missed": 0.041,
+     "released": 0.881,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 150,
+      "released": 2602
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.672,
+     "episodes_missed": 0.037,
+     "released": 0.923,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 206,
+      "released": 4394
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.573,
+     "episodes_missed": 0.017,
+     "released": 0.889,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 64,
+      "released": 2703
+     }
+    }
+   }
+  },
+  "clamp": {
+   "rate_dev": 0.0542,
+   "meanmax_up_trailing": 0.157,
+   "meanmax_up_centered": 0.15,
+   "mean_up_trailing": 0.0162,
+   "mean_up_centered": 0.0158,
+   "realized_rate": 0.154,
+   "composite_missed": 0.006,
+   "ssm": {
+    "TTC<1.5s": {
+     "step_missed": 0.015,
+     "episodes_missed": 0.002,
+     "released": 0.026,
+     "counts": {
+      "steps": 24803,
+      "n": 5177,
+      "multi": 4405,
+      "missed": 8,
+      "released": 114
+     }
+    },
+    "TTC<1.0s": {
+     "step_missed": 0.012,
+     "episodes_missed": 0.002,
+     "released": 0.017,
+     "counts": {
+      "steps": 14076,
+      "n": 3655,
+      "multi": 2954,
+      "missed": 6,
+      "released": 51
+     }
+    },
+    "DRAC>3.4": {
+     "step_missed": 0.03,
+     "episodes_missed": 0.004,
+     "released": 0.039,
+     "counts": {
+      "steps": 24745,
+      "n": 5548,
+      "multi": 4763,
+      "missed": 20,
+      "released": 184
+     }
+    },
+    "DRAC>7.5": {
+     "step_missed": 0.022,
+     "episodes_missed": 0.001,
+     "released": 0.027,
+     "counts": {
+      "steps": 12935,
+      "n": 3849,
+      "multi": 3042,
+      "missed": 5,
+      "released": 82
+     }
+    }
+   }
+  }
+ }
+}
+done in 121s -> r253.json

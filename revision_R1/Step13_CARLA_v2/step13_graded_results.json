@@ -1,0 +1,1284 @@
+{
+ "lead_brake_full": {
+  "B0": {
+   "binary": 0.19293554358888804,
+   "graded": 0.1930434243316054,
+   "graded + release limit": 0.19288213276785998
+  },
+  "all": {
+   "arms": {
+    "fixed|binary": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 1.8815499999999998,
+     "cmd": 0.0,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 20.539957868334078
+    },
+    "fixed|graded": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 1.75385,
+     "cmd": 0.0,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 20.53995528960909
+    },
+    "fixed|graded + release limit": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 1.7213,
+     "cmd": 0.0,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 20.54035640728766
+    },
+    "online|binary": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 14.019483274250952,
+     "ttcmin": 0.0,
+     "cmd": 0.105,
+     "light": 0.105,
+     "onsets": 14.0,
+     "stand": 0.0,
+     "dec": 6.819421562185234
+    },
+    "online|graded": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 13.967283709066525,
+     "ttcmin": 0.0,
+     "cmd": 0.0038372754565901258,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 6.681008940602915
+    },
+    "online|graded + release limit": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 7.828161064652612,
+     "ttcmin": 0.0,
+     "cmd": 0.007967313390351238,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 7.154189437369332
+    },
+    "clamp|binary": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 3.4759,
+     "cmd": 0.225,
+     "light": 0.225,
+     "onsets": 10.0,
+     "stand": 0.19,
+     "dec": 20.54031982942834
+    },
+    "clamp|graded": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 1.8181,
+     "cmd": 0.0037797115406309795,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 20.543760788604548
+    },
+    "clamp|graded + release limit": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 1.7357,
+     "cmd": 0.008074308839227433,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 20.23292470333559
+    }
+   },
+   "tests": {
+    "fixed graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "fixed graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "clamp vs fixed, both graded": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "clamp vs fixed, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "lead_brake_exo": {
+  "B0": {
+   "binary": 0.17814845481409178,
+   "graded": 0.17815524244299155,
+   "graded + release limit": 0.17805068895496615
+  },
+  "all": {
+   "arms": {
+    "fixed|binary": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 1.91625,
+     "cmd": 0.0,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 20.53993283576611
+    },
+    "fixed|graded": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 1.8866999999999998,
+     "cmd": 0.0,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 20.538659583753883
+    },
+    "fixed|graded + release limit": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 1.7974,
+     "cmd": 0.0,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 20.539903154734084
+    },
+    "online|binary": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 13.948168278689781,
+     "ttcmin": 0.0,
+     "cmd": 0.1,
+     "light": 0.1,
+     "onsets": 20.0,
+     "stand": 0.0,
+     "dec": 3.8098012273464796
+    },
+    "online|graded": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 13.909844740004695,
+     "ttcmin": 0.0,
+     "cmd": 0.003631571299744036,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 1.2356287837915119
+    },
+    "online|graded + release limit": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 13.946869311600064,
+     "ttcmin": 0.0,
+     "cmd": 0.006871867048079398,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 2.97057198307499
+    },
+    "clamp|binary": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 1.99805,
+     "cmd": 0.1,
+     "light": 0.1,
+     "onsets": 20.0,
+     "stand": 0.0,
+     "dec": 20.50442443919775
+    },
+    "clamp|graded": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 1.6814,
+     "cmd": 0.0035215014300469406,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 20.539202452932805
+    },
+    "clamp|graded + release limit": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 1.70695,
+     "cmd": 0.006891155745257839,
+     "light": 0.0,
+     "onsets": 0.0,
+     "stand": 0.0,
+     "dec": 20.54306585656405
+    }
+   },
+   "tests": {
+    "fixed graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "fixed graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "clamp vs fixed, both graded": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "clamp vs fixed, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "cut_in_full": {
+  "B0": {
+   "binary": 0.06077174837940286,
+   "graded": 0.06089977057565392,
+   "graded + release limit": 0.06085972286473109
+  },
+  "all": {
+   "arms": {
+    "fixed|binary": {
+     "coll": 0,
+     "reached": 36,
+     "imp": null,
+     "ttcmin": 0.6375,
+     "cmd": 0.014285714285714285,
+     "light": 0.014285714285714285,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 20.540675638414214
+    },
+    "fixed|graded": {
+     "coll": 0,
+     "reached": 38,
+     "imp": null,
+     "ttcmin": 0.63725,
+     "cmd": 0.014285714285714285,
+     "light": 0.014285714285714285,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 20.539954713458577
+    },
+    "fixed|graded + release limit": {
+     "coll": 0,
+     "reached": 37,
+     "imp": null,
+     "ttcmin": 0.6374,
+     "cmd": 0.014285714285714285,
+     "light": 0.014285714285714285,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 20.5398997003405
+    },
+    "online|binary": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 12.532150371084732,
+     "ttcmin": 0.0,
+     "cmd": 0.11926605504587157,
+     "light": 0.11926605504587157,
+     "onsets": 16.0,
+     "stand": 0.0,
+     "dec": 7.572151694246067
+    },
+    "online|graded": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 12.616606356334056,
+     "ttcmin": 0.0,
+     "cmd": 0.018833292974601547,
+     "light": 0.025858250276854927,
+     "onsets": 3.0,
+     "stand": 0.0,
+     "dec": 7.563068900496361
+    },
+    "online|graded + release limit": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 0.626,
+     "cmd": 0.025993843990471055,
+     "light": 0.01904761904761905,
+     "onsets": 2.0,
+     "stand": 0.0,
+     "dec": 7.562545593815155
+    },
+    "clamp|binary": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttcmin": null,
+     "cmd": 0.43636363636363634,
+     "light": 0.43636363636363634,
+     "onsets": 77.0,
+     "stand": 0.8954545454545455,
+     "dec": 0.0
+    },
+    "clamp|graded": {
+     "coll": 0,
+     "reached": 38,
+     "imp": null,
+     "ttcmin": 0.6391,
+     "cmd": 0.01887101061822085,
+     "light": 0.01904761904761905,
+     "onsets": 2.0,
+     "stand": 0.0,
+     "dec": 20.542636737875448
+    },
+    "clamp|graded + release limit": {
+     "coll": 0,
+     "reached": 38,
+     "imp": null,
+     "ttcmin": 0.6435500000000001,
+     "cmd": 0.026693286135872463,
+     "light": 0.028370221327967807,
+     "onsets": 4.0,
+     "stand": 0.0,
+     "dec": 20.087006904637647
+    }
+   },
+   "tests": {
+    "fixed graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "fixed graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "clamp graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "clamp vs fixed, both graded": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs fixed, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "cut_in_exo": {
+  "B0": {
+   "binary": 0.044837726107371786,
+   "graded": 0.04483762884345519,
+   "graded + release limit": 0.044842293362101014
+  },
+  "all": {
+   "arms": {
+    "fixed|binary": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 0.63745,
+     "cmd": 0.014285714285714285,
+     "light": 0.014285714285714285,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 20.5409475944858
+    },
+    "fixed|graded": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 0.63205,
+     "cmd": 0.014285714285714285,
+     "light": 0.014251861882193635,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 20.540245618246516
+    },
+    "fixed|graded + release limit": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 0.6367499999999999,
+     "cmd": 0.014285714285714285,
+     "light": 0.014285714285714285,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 20.540157569451566
+    },
+    "online|binary": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 12.825009667119417,
+     "ttcmin": 0.0,
+     "cmd": 0.11374407582938388,
+     "light": 0.11374407582938388,
+     "onsets": 22.0,
+     "stand": 0.0,
+     "dec": 7.43791066862012
+    },
+    "online|graded": {
+     "coll": 50,
+     "reached": 50,
+     "imp": 13.353376945094123,
+     "ttcmin": 0.0,
+     "cmd": 0.018804655484707493,
+     "light": 0.014285714285714285,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 7.325700861399984
+    },
+    "online|graded + release limit": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 0.62685,
+     "cmd": 0.025083731285255793,
+     "light": 0.014285714285714285,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 7.443204036598917
+    },
+    "clamp|binary": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 0.61275,
+     "cmd": 0.11374407582938388,
+     "light": 0.11374407582938388,
+     "onsets": 22.0,
+     "stand": 0.0,
+     "dec": 20.541010761982832
+    },
+    "clamp|graded": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 0.615,
+     "cmd": 0.01906894213006308,
+     "light": 0.014285714285714285,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 20.542249141225074
+    },
+    "clamp|graded + release limit": {
+     "coll": 0,
+     "reached": 50,
+     "imp": null,
+     "ttcmin": 0.6261,
+     "cmd": 0.02455440504110864,
+     "light": 0.014285714285714285,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 20.544934881939323
+    }
+   },
+   "tests": {
+    "fixed graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "fixed graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "clamp graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded": {
+     "first_only": 0,
+     "second_only": 50,
+     "p": 1.7763568394002505e-15
+    },
+    "clamp vs fixed, both graded": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs fixed, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "crossing_full": {
+  "B0": {
+   "binary": 0.059626334308343944,
+   "graded": 0.059687459939641835,
+   "graded + release limit": 0.05970622695999281
+  },
+  "all": {
+   "arms": {
+    "fixed|binary": {
+     "coll": 1,
+     "reached": 13,
+     "imp": 7.280165712350609,
+     "ttcmin": 1.5613,
+     "cmd": 0.49886363636363634,
+     "light": 0.49886363636363634,
+     "onsets": 72.5,
+     "stand": 0.8738636363636363,
+     "dec": 8.69810310211033
+    },
+    "fixed|graded": {
+     "coll": 1,
+     "reached": 14,
+     "imp": 7.848973867435016,
+     "ttcmin": 1.5611000000000002,
+     "cmd": 0.45408282929614807,
+     "light": 0.4818181818181818,
+     "onsets": 64.5,
+     "stand": 0.7193181818181817,
+     "dec": 20.526890496423288
+    },
+    "fixed|graded + release limit": {
+     "coll": 1,
+     "reached": 15,
+     "imp": 7.280691186444807,
+     "ttcmin": 1.5608,
+     "cmd": 0.8107417851565377,
+     "light": 0.8477272727272727,
+     "onsets": 6.5,
+     "stand": 0.8386363636363636,
+     "dec": 14.448806728715232
+    },
+    "online|binary": {
+     "coll": 11,
+     "reached": 40,
+     "imp": 14.02959828182684,
+     "ttcmin": 0.0,
+     "cmd": 0.10666666666666667,
+     "light": 0.10666666666666667,
+     "onsets": 16.0,
+     "stand": 0.0,
+     "dec": 7.5862507530955305
+    },
+    "online|graded": {
+     "coll": 16,
+     "reached": 40,
+     "imp": 13.993190358085695,
+     "ttcmin": 0.0,
+     "cmd": 0.007762872429160521,
+     "light": 0.009132610508757298,
+     "onsets": 2.0,
+     "stand": 0.0,
+     "dec": 7.530989578202277
+    },
+    "online|graded + release limit": {
+     "coll": 1,
+     "reached": 40,
+     "imp": 7.660713764266701,
+     "ttcmin": 0.8098,
+     "cmd": 0.015509173695520032,
+     "light": 0.05,
+     "onsets": 2.0,
+     "stand": 0.0,
+     "dec": 7.5584843342573365
+    },
+    "clamp|binary": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttcmin": null,
+     "cmd": 0.425,
+     "light": 0.425,
+     "onsets": 74.0,
+     "stand": 0.8772727272727273,
+     "dec": 0.0
+    },
+    "clamp|graded": {
+     "coll": 1,
+     "reached": 24,
+     "imp": 7.283854526387054,
+     "ttcmin": 1.5733,
+     "cmd": 0.15094698982891358,
+     "light": 0.2306902985074627,
+     "onsets": 14.0,
+     "stand": 0.0,
+     "dec": 20.540122910777335
+    },
+    "clamp|graded + release limit": {
+     "coll": 1,
+     "reached": 19,
+     "imp": 7.228996785628568,
+     "ttcmin": 1.563,
+     "cmd": 0.5158654856375752,
+     "light": 0.5170454545454546,
+     "onsets": 7.0,
+     "stand": 0.7056818181818182,
+     "dec": 19.976400352786325
+    }
+   },
+   "tests": {
+    "fixed graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "fixed graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online graded vs binary": {
+     "first_only": 10,
+     "second_only": 5,
+     "p": 0.3017578125
+    },
+    "online graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 10,
+     "p": 0.001953125
+    },
+    "clamp graded vs binary": {
+     "first_only": 1,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp graded + release limit vs binary": {
+     "first_only": 1,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded": {
+     "first_only": 0,
+     "second_only": 15,
+     "p": 6.103515625e-05
+    },
+    "clamp vs fixed, both graded": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs fixed, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  },
+  "valid": {
+   "arms": {
+    "fixed|binary": {
+     "coll": 0,
+     "reached": 12,
+     "imp": null,
+     "ttcmin": 1.56495,
+     "cmd": 0.49318181818181817,
+     "light": 0.49318181818181817,
+     "onsets": 80,
+     "stand": 0.8681818181818182,
+     "dec": 19.92650478953783
+    },
+    "fixed|graded": {
+     "coll": 0,
+     "reached": 13,
+     "imp": null,
+     "ttcmin": 1.5615,
+     "cmd": 0.4621460517533728,
+     "light": 0.49772727272727274,
+     "onsets": 71,
+     "stand": 0.725,
+     "dec": 20.53982523148419
+    },
+    "fixed|graded + release limit": {
+     "coll": 0,
+     "reached": 14,
+     "imp": null,
+     "ttcmin": 1.5609,
+     "cmd": 0.8048883369231516,
+     "light": 0.8454545454545455,
+     "onsets": 7,
+     "stand": 0.8318181818181818,
+     "dec": 20.53974744904878
+    },
+    "online|binary": {
+     "coll": 10,
+     "reached": 39,
+     "imp": 14.03633445273062,
+     "ttcmin": 0.0,
+     "cmd": 0.10666666666666667,
+     "light": 0.10666666666666667,
+     "onsets": 15,
+     "stand": 0.0,
+     "dec": 7.591354213249417
+    },
+    "online|graded": {
+     "coll": 15,
+     "reached": 39,
+     "imp": 14.001063391103436,
+     "ttcmin": 0.0,
+     "cmd": 0.007588199060371399,
+     "light": 0.00909090909090909,
+     "onsets": 2,
+     "stand": 0.0,
+     "dec": 7.547780121752979
+    },
+    "online|graded + release limit": {
+     "coll": 0,
+     "reached": 39,
+     "imp": null,
+     "ttcmin": 0.8118,
+     "cmd": 0.01563042739740273,
+     "light": 0.05,
+     "onsets": 2,
+     "stand": 0.0,
+     "dec": 7.564151735385231
+    },
+    "clamp|binary": {
+     "coll": 0,
+     "reached": 0,
+     "imp": null,
+     "ttcmin": null,
+     "cmd": 0.425,
+     "light": 0.425,
+     "onsets": 74,
+     "stand": 0.875,
+     "dec": 0.0
+    },
+    "clamp|graded": {
+     "coll": 0,
+     "reached": 23,
+     "imp": null,
+     "ttcmin": 1.5735,
+     "cmd": 0.1615824370602985,
+     "light": 0.24489795918367346,
+     "onsets": 15,
+     "stand": 0.0,
+     "dec": 20.540816601790233
+    },
+    "clamp|graded + release limit": {
+     "coll": 0,
+     "reached": 18,
+     "imp": null,
+     "ttcmin": 1.56825,
+     "cmd": 0.6844183300471913,
+     "light": 0.7159090909090909,
+     "onsets": 7,
+     "stand": 0.6977272727272728,
+     "dec": 20.540021955074007
+    }
+   },
+   "tests": {
+    "fixed graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "fixed graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online graded vs binary": {
+     "first_only": 10,
+     "second_only": 5,
+     "p": 0.3017578125
+    },
+    "online graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 10,
+     "p": 0.001953125
+    },
+    "clamp graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded": {
+     "first_only": 0,
+     "second_only": 15,
+     "p": 6.103515625e-05
+    },
+    "clamp vs fixed, both graded": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs fixed, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ },
+ "crossing_exo": {
+  "B0": {
+   "binary": 0.043308714534243085,
+   "graded": 0.04329578406334791,
+   "graded + release limit": 0.04335429386688322
+  },
+  "all": {
+   "arms": {
+    "fixed|binary": {
+     "coll": 1,
+     "reached": 27,
+     "imp": 7.250165498356642,
+     "ttcmin": 1.5649,
+     "cmd": 0.046865969108121575,
+     "light": 0.046865969108121575,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 20.54003173128034
+    },
+    "fixed|graded": {
+     "coll": 1,
+     "reached": 40,
+     "imp": 7.25000337298011,
+     "ttcmin": 1.5775000000000001,
+     "cmd": 0.010169560006152857,
+     "light": 0.03871061480343725,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 20.54017025143949
+    },
+    "fixed|graded + release limit": {
+     "coll": 1,
+     "reached": 40,
+     "imp": 7.28073791620022,
+     "ttcmin": 1.57585,
+     "cmd": 0.012150547672747357,
+     "light": 0.045454545454545456,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 20.54033297669608
+    },
+    "online|binary": {
+     "coll": 34,
+     "reached": 40,
+     "imp": 13.840768005395622,
+     "ttcmin": 0.0,
+     "cmd": 0.10227272727272728,
+     "light": 0.10227272727272728,
+     "onsets": 23.0,
+     "stand": 0.0,
+     "dec": 7.080230647383271
+    },
+    "online|graded": {
+     "coll": 39,
+     "reached": 40,
+     "imp": 13.824779488736088,
+     "ttcmin": 0.0,
+     "cmd": 0.00623386917320527,
+     "light": 0.004545454545454545,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 6.6084487246720975
+    },
+    "online|graded + release limit": {
+     "coll": 1,
+     "reached": 40,
+     "imp": 8.275404151988583,
+     "ttcmin": 0.50015,
+     "cmd": 0.007208840404329582,
+     "light": 0.004545454545454545,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 7.346775323903959
+    },
+    "clamp|binary": {
+     "coll": 1,
+     "reached": 40,
+     "imp": 8.322272476876151,
+     "ttcmin": 1.57225,
+     "cmd": 0.10454545454545454,
+     "light": 0.10454545454545454,
+     "onsets": 22.0,
+     "stand": 0.0,
+     "dec": 19.33120538565872
+    },
+    "clamp|graded": {
+     "coll": 1,
+     "reached": 40,
+     "imp": 7.282083552462265,
+     "ttcmin": 1.5585499999999999,
+     "cmd": 0.006970297268417044,
+     "light": 0.0045871559633027525,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 20.540845668555807
+    },
+    "clamp|graded + release limit": {
+     "coll": 1,
+     "reached": 40,
+     "imp": 7.283024351501484,
+     "ttcmin": 1.57695,
+     "cmd": 0.007235392400334745,
+     "light": 0.015398378316646998,
+     "onsets": 1.0,
+     "stand": 0.0,
+     "dec": 20.542569539412767
+    }
+   },
+   "tests": {
+    "fixed graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "fixed graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online graded vs binary": {
+     "first_only": 5,
+     "second_only": 0,
+     "p": 0.0625
+    },
+    "online graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 33,
+     "p": 2.3283064365386963e-10
+    },
+    "clamp graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded": {
+     "first_only": 0,
+     "second_only": 38,
+     "p": 7.275957614183426e-12
+    },
+    "clamp vs fixed, both graded": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs fixed, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  },
+  "valid": {
+   "arms": {
+    "fixed|binary": {
+     "coll": 0,
+     "reached": 26,
+     "imp": null,
+     "ttcmin": 1.5668,
+     "cmd": 0.04888888888888889,
+     "light": 0.04888888888888889,
+     "onsets": 1,
+     "stand": 0.0,
+     "dec": 20.54026341879997
+    },
+    "fixed|graded": {
+     "coll": 0,
+     "reached": 39,
+     "imp": null,
+     "ttcmin": 1.578,
+     "cmd": 0.012199260423200029,
+     "light": 0.04524886877828054,
+     "onsets": 1,
+     "stand": 0.0,
+     "dec": 20.540316876826143
+    },
+    "fixed|graded + release limit": {
+     "coll": 0,
+     "reached": 39,
+     "imp": null,
+     "ttcmin": 1.5793,
+     "cmd": 0.015356387903591872,
+     "light": 0.05909090909090909,
+     "onsets": 1,
+     "stand": 0.0,
+     "dec": 20.541541035839064
+    },
+    "online|binary": {
+     "coll": 33,
+     "reached": 39,
+     "imp": 13.845354220327277,
+     "ttcmin": 0.0,
+     "cmd": 0.1031390134529148,
+     "light": 0.1031390134529148,
+     "onsets": 23,
+     "stand": 0.0,
+     "dec": 7.187984644055064
+    },
+    "online|graded": {
+     "coll": 38,
+     "reached": 39,
+     "imp": 13.826415541278216,
+     "ttcmin": 0.0,
+     "cmd": 0.006794658088392981,
+     "light": 0.004545454545454545,
+     "onsets": 1,
+     "stand": 0.0,
+     "dec": 6.612945587956808
+    },
+    "online|graded + release limit": {
+     "coll": 0,
+     "reached": 39,
+     "imp": null,
+     "ttcmin": 0.5004,
+     "cmd": 0.007455847494660621,
+     "light": 0.004545454545454545,
+     "onsets": 1,
+     "stand": 0.0,
+     "dec": 7.348808271438891
+    },
+    "clamp|binary": {
+     "coll": 0,
+     "reached": 39,
+     "imp": null,
+     "ttcmin": 1.5733,
+     "cmd": 0.10454545454545454,
+     "light": 0.10454545454545454,
+     "onsets": 22,
+     "stand": 0.0,
+     "dec": 19.353685675913006
+    },
+    "clamp|graded": {
+     "coll": 0,
+     "reached": 39,
+     "imp": null,
+     "ttcmin": 1.5589,
+     "cmd": 0.007016382231302656,
+     "light": 0.004545454545454545,
+     "onsets": 1,
+     "stand": 0.0,
+     "dec": 20.541001878112397
+    },
+    "clamp|graded + release limit": {
+     "coll": 0,
+     "reached": 39,
+     "imp": null,
+     "ttcmin": 1.5793,
+     "cmd": 0.007486857859409969,
+     "light": 0.012448132780082987,
+     "onsets": 1,
+     "stand": 0.0,
+     "dec": 20.547947889061895
+    }
+   },
+   "tests": {
+    "fixed graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "fixed graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "online graded vs binary": {
+     "first_only": 5,
+     "second_only": 0,
+     "p": 0.0625
+    },
+    "online graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 33,
+     "p": 2.3283064365386963e-10
+    },
+    "clamp graded vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp graded + release limit vs binary": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded": {
+     "first_only": 0,
+     "second_only": 38,
+     "p": 7.275957614183426e-12
+    },
+    "clamp vs fixed, both graded": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs online, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    },
+    "clamp vs fixed, both graded + release limit": {
+     "first_only": 0,
+     "second_only": 0,
+     "p": 1.0
+    }
+   }
+  }
+ }
+}

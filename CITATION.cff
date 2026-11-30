@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite both the paper and this archived repository."
-title: "A Safety Clamp for Adaptive Forward-Collision Avoidance in Intelligent Vehicles (code and results)"
+title: "Online Recalibration of Forward-Collision Supervisors: Mid-Conflict Release and a Safety Clamp (code and results)"
 authors:
   - family-names: "Hossain"
     given-names: "Mohammad Belayet"
@@ -8,14 +8,14 @@ authors:
     given-names: "Md Abdus Samad"
   - family-names: "Yamada"
     given-names: "Kou"
-version: "1.3.0"
-date-released: "2026-09-27"
+version: "1.4.0"
+date-released: "2026-11-30"
 license: MIT
 doi: "10.5281/zenodo.20697775"
 repository-code: "https://github.com/autism-researcher/online-recalibration-fca"
 preferred-citation:
   type: article
-  title: "A Safety Clamp for Adaptive Forward-Collision Avoidance in Intelligent Vehicles"
+  title: "Online Recalibration of Forward-Collision Supervisors: Mid-Conflict Release and a Safety Clamp"
   authors:
     - family-names: "Hossain"
       given-names: "Mohammad Belayet"
@@ -23,6 +23,6 @@ preferred-citation:
       given-names: "Md Abdus Samad"
     - family-names: "Yamada"
       given-names: "Kou"
-  journal: "Transportation Research Part C: Emerging Technologies"
+  journal: "Reliability Engineering & System Safety"
   year: 2026
-  notes: "Submitted."
+  notes: "Under revision (JRESS-D-26-07685)."

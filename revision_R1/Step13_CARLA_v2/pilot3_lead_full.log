@@ -1,0 +1,22 @@
+Loading map Town04 (first load can take a while) ...
+config sha256 cff20656fb9f4a53
+calibration drive seed 1000 point 194: 400 samples, p90 0.4257
+calibration drive seed 1001 point 169: 400 samples, p90 0.4439
+calibration drive seed 1002 point 79: 400 samples, p90 0.4364
+B0 = 0.4366 from 1200 samples
+seed  0 none   collision                          geo_t=9.650000000000002 sensor_t=9.65 a_req=4.2 pre_rate=0.0 dev=0.012 (13s)
+seed  0 fixed  collision                          geo_t=9.695 sensor_t=9.65 a_req=4.2 pre_rate=0.0 dev=0.012 (13s)
+seed  0 online collision                          geo_t=9.950000000000001 sensor_t=9.9 a_req=3.88 pre_rate=0.1125 dev=0.012 (13s)
+seed  0 clamp  no_collision                       geo_t=None sensor_t=None a_req=3.89 pre_rate=0.1125 dev=0.012 (21s)
+seed  0 aeb    no_collision                       geo_t=None sensor_t=None a_req=4.2 pre_rate=0.0 dev=0.012 (21s)
+seed  1 none   post_resolution_contact            geo_t=10.67 sensor_t=10.65 a_req=3.84 pre_rate=0.0 dev=0.015 (10s)
+seed  1 fixed  no_collision                       geo_t=None sensor_t=None a_req=3.84 pre_rate=0.0 dev=0.015 (16s)
+seed  1 online collision                          geo_t=10.04 sensor_t=10.05 a_req=3.67 pre_rate=0.1 dev=0.015 (10s)
+seed  1 clamp  collision                          geo_t=11.115000000000002 sensor_t=11.100000000000001 a_req=3.62 pre_rate=0.1125 dev=0.014 (10s)
+seed  1 aeb    no_collision                       geo_t=None sensor_t=None a_req=3.84 pre_rate=0.0 dev=0.014 (16s)
+seed  2 none   collision                          geo_t=9.600000000000001 sensor_t=9.55 a_req=4.35 pre_rate=0.0 dev=0.016 (8s)
+seed  2 fixed  collision                          geo_t=9.64 sensor_t=9.600000000000001 a_req=4.35 pre_rate=0.0 dev=0.016 (9s)
+seed  2 online collision                          geo_t=9.84 sensor_t=9.8 a_req=4.02 pre_rate=0.1125 dev=0.016 (9s)
+seed  2 clamp  no_collision                       geo_t=None sensor_t=None a_req=4.02 pre_rate=0.1125 dev=0.016 (14s)
+seed  2 aeb    no_collision                       geo_t=None sensor_t=None a_req=4.35 pre_rate=0.0 dev=0.016 (14s)
+wrote pilot3_lead_A_summary.csv, pilot3_lead_A_ticks.csv, pilot3_lead_A_config.json, pilot3_lead_A_calib.json
