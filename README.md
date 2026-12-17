@@ -1,9 +1,16 @@
-# Online Recalibration of Forward-Collision Supervisors: Mid-Conflict Release and a Safety Clamp
+# A Safety Clamp for Adaptive Forward-Collision Avoidance in Intelligent Vehicles
 
-Code, derived results and figures for the paper *Online Recalibration of Forward-Collision
-Supervisors: Mid-Conflict Release and a Safety Clamp* by M. B. Hossain, M. A. S. Kamal and
-K. Yamada (under revision at *Reliability Engineering & System Safety*, 2026; first version
-titled *A Safety Clamp for Adaptive Forward-Collision Avoidance in Intelligent Vehicles*).
+Code, derived results and figures for the paper *A Safety Clamp for Adaptive
+Forward-Collision Avoidance in Intelligent Vehicles* by M. B. Hossain, M. A. S. Kamal and
+K. Yamada (under revision at *Reliability Engineering & System Safety*, JRESS-D-26-07685).
+Versions 1.4.0 and earlier of this archive used a working title, *Online Recalibration of
+Forward-Collision Supervisors: Mid-Conflict Release and a Safety Clamp*; the paper keeps its
+original title.
+
+**Version 1.4.1** adds the scripts that draw the final versions of Figs. 2, 3 and S1 and the
+DRAC headway-clip count (`revision_R1/Step23_figure_labels/`, `revision_R1/Step26_drac_clip/`),
+includes `revision_R1/Step21_paired_ci/` and `revision_R1/Step22_quantile_ties/` in a tagged
+release, restores the paper's title and updates the main results below to the revised paper.
 
 **Version 1.4.0** adds `revision_R1/`: the computations of the revision, including the CARLA
 conflict harness v2 (`revision_R1/Step13_CARLA_v2/carla_v2_scenarios.py`) and its per-episode
@@ -47,8 +54,8 @@ scripts/final/            analysis for the paper (all naturalistic tables and fi
 results/final/causal/     results of the paper (causal features)
 results/final/offline/    comparison run with offline features (Section 6.4)
 carla/                    CARLA harness v1 (first submission; superseded by revision_R1/Step13_CARLA_v2)
-cs_{lead,cut,cross}_b.csv per-seed CARLA outcomes of the v1 harness (first submission)
-revision_R1/              revision computations (v1.4.0); see revision_R1/README.md
+cs_{lead,cut,cross}_b.csv per-seed CARLA outcomes of the v1 harness (first submission; withdrawn)
+revision_R1/              revision computations (v1.4.0, v1.4.1); see revision_R1/README.md
 scripts/rerun_2026_09/    export of the compact per-step streams and the within-track check
 scripts/ngsim_denoise_sensitivity.py   NGSIM low-pass cutoff sweep (offline features)
 scripts/density_check.py               boundary-density estimate (Proposition 1 condition)
@@ -77,10 +84,16 @@ the configuration, the bootstrap seed and the software versions.
 - Its mean segment-wise maximum under-protection is 0.413 against the trailing
   reference (0.382 centered). With the clamp (N_s = 2500, m = 0.02) it is 0.143
   (0.118), at a realized intervention rate of 0.138 against the target 0.10.
-- In 90 scripted CARLA conflicts (lead braking, cut-in, pedestrian crossing; 30 seeds
-  each), the online update collided in 42 trials and the clamped supervisor in none.
-  This is a simulation result for the tested scenarios, not a guarantee of collision
-  avoidance.
+- Mid-conflict release in multi-step TTC < 1.5 s episodes falls from 42.1% (online
+  update) to 1.5% (clamp). The clamp is not dominant: a small fixed step (gamma = 0.002)
+  and a two-sided change-point refit reach similar or lower under-protection.
+- In scripted CARLA conflicts with the v2 harness (`revision_R1/Step13_CARLA_v2`; lead
+  braking, cut-in, pedestrian crossing; 50 seeds each, 39 valid crossing seeds) and a risk
+  score without braking-raised terms, the clamp had no collision in 139 valid conflicts and
+  the online update collided in 133. With the full score the clamp stopped the vehicle
+  before the cut-in and crossing conflicts (loss of availability). The earlier 30-seed
+  v1 result (42/90 vs 0/90, `cs_*_b.csv`) is withdrawn. These are simulation results for
+  the tested scenarios, not a guarantee of collision avoidance.
 
 ## Intellectual property
 

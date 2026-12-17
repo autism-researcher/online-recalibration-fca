@@ -1,0 +1,132 @@
+{
+  "hmin": 2.0,
+  "hmax": 60.0,
+  "corpora": {
+    "highd": {
+      "evaluated_steps": 1579500,
+      "clip_at_2m": 0,
+      "clip_at_60m": 822986,
+      "ttc_le_0.05s": 0,
+      "labels": {
+        "TTC<1.5s": {
+          "danger_steps": 18,
+          "of_which_clip_2m": 0,
+          "of_which_clip_60m": 0,
+          "of_which_ttc_le_0.05s": 0
+        },
+        "TTC<1.0s": {
+          "danger_steps": 1,
+          "of_which_clip_2m": 0,
+          "of_which_clip_60m": 0,
+          "of_which_ttc_le_0.05s": 0
+        },
+        "DRAC>3.4": {
+          "danger_steps": 0,
+          "of_which_clip_2m": 0,
+          "of_which_clip_60m": 0,
+          "of_which_ttc_le_0.05s": 0
+        },
+        "DRAC>7.5": {
+          "danger_steps": 0,
+          "of_which_clip_2m": 0,
+          "of_which_clip_60m": 0,
+          "of_which_ttc_le_0.05s": 0
+        }
+      }
+    },
+    "ngsim": {
+      "evaluated_steps": 5400000,
+      "clip_at_2m": 6229,
+      "clip_at_60m": 779133,
+      "ttc_le_0.05s": 46,
+      "labels": {
+        "TTC<1.5s": {
+          "danger_steps": 24591,
+          "of_which_clip_2m": 1412,
+          "of_which_clip_60m": 1294,
+          "of_which_ttc_le_0.05s": 46
+        },
+        "TTC<1.0s": {
+          "danger_steps": 14057,
+          "of_which_clip_2m": 1142,
+          "of_which_clip_60m": 863,
+          "of_which_ttc_le_0.05s": 46
+        },
+        "DRAC>3.4": {
+          "danger_steps": 23212,
+          "of_which_clip_2m": 659,
+          "of_which_clip_60m": 2291,
+          "of_which_ttc_le_0.05s": 46
+        },
+        "DRAC>7.5": {
+          "danger_steps": 12729,
+          "of_which_clip_2m": 472,
+          "of_which_clip_60m": 1686,
+          "of_which_ttc_le_0.05s": 46
+        }
+      }
+    },
+    "waymo": {
+      "evaluated_steps": 405000,
+      "clip_at_2m": 0,
+      "clip_at_60m": 146884,
+      "ttc_le_0.05s": 0,
+      "labels": {
+        "TTC<1.5s": {
+          "danger_steps": 194,
+          "of_which_clip_2m": 0,
+          "of_which_clip_60m": 0,
+          "of_which_ttc_le_0.05s": 0
+        },
+        "TTC<1.0s": {
+          "danger_steps": 18,
+          "of_which_clip_2m": 0,
+          "of_which_clip_60m": 0,
+          "of_which_ttc_le_0.05s": 0
+        },
+        "DRAC>3.4": {
+          "danger_steps": 1533,
+          "of_which_clip_2m": 0,
+          "of_which_clip_60m": 318,
+          "of_which_ttc_le_0.05s": 0
+        },
+        "DRAC>7.5": {
+          "danger_steps": 206,
+          "of_which_clip_2m": 0,
+          "of_which_clip_60m": 32,
+          "of_which_ttc_le_0.05s": 0
+        }
+      }
+    }
+  },
+  "pooled": {
+    "evaluated_steps": 7384500,
+    "clip_at_2m": 6229,
+    "clip_at_60m": 1749003,
+    "ttc_le_0.05s": 46,
+    "TTC<1.5s": {
+      "danger_steps": 24803,
+      "of_which_clip_2m": 1412,
+      "of_which_clip_60m": 1294,
+      "of_which_ttc_le_0.05s": 46
+    },
+    "TTC<1.0s": {
+      "danger_steps": 14076,
+      "of_which_clip_2m": 1142,
+      "of_which_clip_60m": 863,
+      "of_which_ttc_le_0.05s": 46
+    },
+    "DRAC>3.4": {
+      "danger_steps": 24745,
+      "of_which_clip_2m": 659,
+      "of_which_clip_60m": 2609,
+      "of_which_ttc_le_0.05s": 46
+    },
+    "DRAC>7.5": {
+      "danger_steps": 12935,
+      "of_which_clip_2m": 472,
+      "of_which_clip_60m": 1718,
+      "of_which_ttc_le_0.05s": 46
+    }
+  }
+}
