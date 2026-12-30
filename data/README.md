@@ -15,7 +15,7 @@ Expected layout after download:
 data/
   highd/   # *_tracks.csv, *_tracksMeta.csv, *_recordingMeta.csv (via the levelXdata tools)
   ngsim/   # vehicle trajectory CSV(s)
-  waymo/   # Open Motion scenario protos / tfrecords
+  waymo/   # Open Motion scenario tfrecords, in training/ and validation/
 ```
 
 These folders are git-ignored so the raw data is never committed.
@@ -25,5 +25,5 @@ These folders are git-ignored so the raw data is never committed.
 Risk values `R_t` are computed with the frozen eight-feature pipeline of the companion work
 (speed, longitudinal acceleration, jerk, steering variation, lane offset, time-to-collision, time
 headway, local density; each normalized to [0,1] and combined with fixed weights). No feature or
-weight is retuned in this paper. The scripts in `scripts/final/` read the compact per-step
-exports written by that pipeline (see `results/final/README.md`).
+weight is retuned in this paper. The per-step streams are built by `corrected_2026_12/extraction/` and read by
+`corrected_2026_12/analysis/`. The base feature package of that pipeline and the per-step streams are not in this repository.

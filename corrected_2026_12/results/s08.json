@@ -1,0 +1,163 @@
+{
+ "manifest": {
+  "taus": [
+   0.05,
+   0.1
+  ],
+  "gamma": 0.05,
+  "config": {
+   "TAU": 0.1,
+   "SEG": 15000,
+   "WARM": 1500,
+   "WIN": 600,
+   "NS": 2500,
+   "GAMMA": 0.05,
+   "MARGIN": 0.02,
+   "TAUS": [
+    0.05,
+    0.1,
+    0.15,
+    0.2
+   ],
+   "MARGINS": [
+    0.0,
+    0.01,
+    0.02,
+    0.04
+   ],
+   "GAMMAS": [
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.2
+   ],
+   "WINS": [
+    300,
+    600,
+    1200
+   ],
+   "NSS": [
+    1000,
+    2500,
+    5000
+   ],
+   "TAU_MATCH": 0.14,
+   "AEB_TTC": 2.0,
+   "COMPOSITE_Q": 0.98,
+   "BATCH_PERIOD": 1500,
+   "CUSUM_H": 6.0,
+   "CUSUM_K": 0.5,
+   "DECAY_ETA0": [
+    0.05,
+    0.5
+   ],
+   "DECAY_POWER": 0.5,
+   "HZ": {
+    "highd": 25.0,
+    "ngsim": 10.0,
+    "waymo": 10.0
+   },
+   "N_BOOT": 2000,
+   "SEED": 0,
+   "SSMS": [
+    [
+     "TTC<1.5s",
+     "ttc",
+     1.5
+    ],
+    [
+     "TTC<1.0s",
+     "ttc",
+     1.0
+    ],
+    [
+     "DRAC>3.4",
+     "drac",
+     3.4
+    ],
+    [
+     "DRAC>7.5",
+     "drac",
+     7.5
+    ]
+   ]
+  },
+  "self_check": {
+   "passed": true,
+   "max_float_diff": 0.0
+  },
+  "pipeline_sha256": "e69de9c6abe5c2b22cb017f413456fa920430bf8e6fa5f40a2a45c81e0fe9068",
+  "script_sha256": "a1d93d9497e3f56152d5b1b26624283aa5d63bb410ae2f911f3ae626f90e2fef",
+  "weights_sha256": "42d90b01e665f48cedc27159f957ae176c9422ae1f5f35e872b463df3a05d41d",
+  "reference_sha256": "fea4fb0405d6ee388947595c6febd368a57840b1b5f8c5939d2ee06701b0b095",
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "created": "2026-12-29 16:49:19",
+  "runtime_s": 70
+ },
+ "results": {
+  "0.05": {
+   "step_up": 0.0475,
+   "step_down": 0.0025,
+   "ratio": 19.0,
+   "online": {
+    "rate_dev": 0.0032,
+    "meanmax_up_trailing": 0.2904,
+    "meanmax_up_centered": 0.2312,
+    "mean_up_trailing": 0.01399,
+    "mean_up_centered": 0.01084,
+    "realized_rate": 0.05,
+    "share_above_trailing": 0.2736,
+    "excursions": 61428,
+    "run_mean_steps": 23.8,
+    "run_p95_steps": 91.0,
+    "run_max_steps": 394
+   },
+   "clamp": {
+    "rate_dev": 0.0239,
+    "meanmax_up_trailing": 0.1528,
+    "meanmax_up_centered": 0.1111,
+    "mean_up_trailing": 0.00922,
+    "mean_up_centered": 0.00811,
+    "realized_rate": 0.0688,
+    "share_above_trailing": 0.3153,
+    "excursions": 49764,
+    "run_mean_steps": 33.9,
+    "run_p95_steps": 173.0,
+    "run_max_steps": 694
+   }
+  },
+  "0.1": {
+   "step_up": 0.045,
+   "step_down": 0.005,
+   "ratio": 9.0,
+   "online": {
+    "rate_dev": 0.0031,
+    "meanmax_up_trailing": 0.3274,
+    "meanmax_up_centered": 0.2791,
+    "mean_up_trailing": 0.01612,
+    "mean_up_centered": 0.0126,
+    "realized_rate": 0.1,
+    "share_above_trailing": 0.293,
+    "excursions": 120195,
+    "run_mean_steps": 13.0,
+    "run_p95_steps": 57.0,
+    "run_max_steps": 361
+   },
+   "clamp": {
+    "rate_dev": 0.0392,
+    "meanmax_up_trailing": 0.1458,
+    "meanmax_up_centered": 0.107,
+    "mean_up_trailing": 0.00969,
+    "mean_up_centered": 0.00785,
+    "realized_rate": 0.1354,
+    "share_above_trailing": 0.329,
+    "excursions": 89600,
+    "run_mean_steps": 19.6,
+    "run_p95_steps": 110.0,
+    "run_max_steps": 572
+   }
+  }
+ }
+}

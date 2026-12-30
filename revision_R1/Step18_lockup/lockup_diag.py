@@ -1,4 +1,4 @@
-import sys, pandas as pd, numpy as np
+import os, sys, pandas as pd, numpy as np
 f=sys.argv[1]
 t=pd.read_csv(f+'_ticks.csv'); s=pd.read_csv(f+'_summary.csv').set_index(['arm','seed'])
 out=[]
@@ -22,7 +22,7 @@ for (arm,seed),g in t[t.arm.isin(['fixed','clamp','online'])].groupby(['arm','se
        frac_stand=(g.speed<0.5).mean(),onsets=onsets,
        R_restart_med=g[(g.speed<0.5)&(g.throttle>0.5)].risk.median()))
 r=pd.DataFrame(out)
-r.to_csv('/home/claude/lockup_'+f.split('/')[-1]+'.csv',index=False)
+r.to_csv('lockup_'+os.path.basename(f)+'.csv',index=False)
 pd.set_option('display.width',250)
 print(r.groupby(['arm','reached']).agg(n=('seed','size'),calmR=('calmR','median'),B0=('B0','median'),ff=('first_fire','median'),
    Bff=('B_at_ff','median'),Rbr=('Rbrake_med','median'),Bbr=('Bbrake_med','median'),

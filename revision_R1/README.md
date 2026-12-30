@@ -1,5 +1,7 @@
 # revision_R1: computations for the RESS revision (v1.4.0, v1.4.1)
 
+**Superseded by version 1.5.0.** The naturalistic (highD, NGSIM, Waymo) results in the step folders contain the data errors listed in `../CHANGELOG.md` and must not be used. The corrected results are in `../corrected_2026_12/`. The CARLA folders (Step13, Step18 and the CARLA part of Step17) are not affected and are used in the paper. Table and figure numbers below are those of an earlier draft.
+
 Code and results added for the first revision of *A Safety Clamp for Adaptive Forward-Collision
 Avoidance in Intelligent Vehicles* (Reliability Engineering & System Safety,
 JRESS-D-26-07685). Every offline step reuses `scripts/final/final_pipeline.py` of v1.3.0 unchanged

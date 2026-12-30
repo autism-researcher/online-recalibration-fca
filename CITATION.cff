@@ -8,8 +8,8 @@ authors:
     given-names: "Md Abdus Samad"
   - family-names: "Yamada"
     given-names: "Kou"
-version: "1.4.1"
-date-released: "2026-12-17"
+version: "1.5.0"
+date-released: "2026-12-30"
 license: MIT
 doi: "10.5281/zenodo.20697774"
 repository-code: "https://github.com/autism-researcher/online-recalibration-fca"

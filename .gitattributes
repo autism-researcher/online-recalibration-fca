@@ -5,3 +5,6 @@ scripts/final/carla_weights.json -text
 
 # Revision files: keep byte-identical (SHA-256 recorded in each step folder)
 revision_R1/** -text
+
+# Corrected analysis: no line-ending conversion
+corrected_2026_12/** -text

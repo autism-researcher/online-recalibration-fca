@@ -3,19 +3,13 @@
 Code, derived results and figures for the paper *A Safety Clamp for Adaptive
 Forward-Collision Avoidance in Intelligent Vehicles* by M. B. Hossain, M. A. S. Kamal and
 K. Yamada (under revision at *Reliability Engineering & System Safety*, JRESS-D-26-07685).
-Versions 1.4.0 and earlier of this archive used a working title, *Online Recalibration of
-Forward-Collision Supervisors: Mid-Conflict Release and a Safety Clamp*; the paper keeps its
-original title.
+Versions 1.0.0 to 1.2.0 and version 1.4.0 of this archive had other titles.
 
-**Version 1.4.1** adds the scripts that draw the final versions of Figs. 2, 3 and S1 and the
-DRAC headway-clip count (`revision_R1/Step23_figure_labels/`, `revision_R1/Step26_drac_clip/`),
-includes `revision_R1/Step21_paired_ci/` and `revision_R1/Step22_quantile_ties/` in a tagged
-release, restores the paper's title and updates the main results below to the revised paper.
-
-**Version 1.4.0** adds `revision_R1/`: the computations of the revision, including the CARLA
-conflict harness v2 (`revision_R1/Step13_CARLA_v2/carla_v2_scenarios.py`) and its per-episode
-results. See `revision_R1/README.md` for which folder produces which table. The closed-loop
-results in the revised paper come from the v2 harness, not from `carla/carla_conflict_scenarios.py`.
+**Version 1.5.0 corrects the naturalistic results.** The highD, NGSIM and Waymo results of versions 1.4.1 and earlier
+contain data errors and must not be used. In NGSIM, tracks of different vehicles were joined, the gap was measured
+front to front, and the closing speed was smoothed across a change of leader. The highD and Waymo samples came from
+only part of the recordings. `CHANGELOG.md` lists the errors and compares old and new main results. The corrected code
+and results are in `corrected_2026_12/`. The CARLA results are not affected.
 
 A forward-collision-avoidance (FCA) supervisor intervenes when a bounded risk score
 exceeds a boundary calibrated to a target intervention rate. An online (adaptive
@@ -33,7 +27,8 @@ under their terms of use:
 
 - **highD**: Institute for Automotive Engineering (ika), RWTH Aachen University, via levelXdata
 - **NGSIM**: U.S. Federal Highway Administration
-- **Waymo Open Motion Dataset**: Waymo LLC
+- **Waymo Open Motion Dataset**: Waymo LLC. This work was made using the Waymo Open Dataset, provided by Waymo LLC under
+  the Waymo Dataset License Agreement for Non-Commercial Use, available at https://waymo.com/open/terms.
 
 The datasets and the per-step streams derived from them are not redistributed here
 (see `data/README.md`). The repository contains the code, the derived result files,
@@ -42,29 +37,17 @@ the figures and the frozen risk-score weights (`carla_weights.json`).
 ## Repository layout
 
 ```
-scripts/final/            analysis for the paper (all naturalistic tables and figures)
-  final_pipeline.py         one pass over the per-step exports -> results JSON with manifest
-  make_tables.py            numbers.json and LaTeX table bodies
-  make_figures.py           data figures
-  make_method_flow.py       method diagram (Fig. 1)
-  supplementary_checks.py   secondary checks quoted in the text
-  tradeoff_sweep.py         intervention burden vs under-protection (Table S4)
-  clamp_streaming.py        streaming O(log N_s) implementation of Algorithm 1
-  verify_streaming.py       equivalence and timing check of the streaming clamp
-results/final/causal/     results of the paper (causal features)
-results/final/offline/    comparison run with offline features (Section 6.4)
-carla/                    CARLA harness v1 (first submission; superseded by revision_R1/Step13_CARLA_v2)
-cs_{lead,cut,cross}_b.csv per-seed CARLA outcomes of the v1 harness (first submission; withdrawn)
-revision_R1/              revision computations (v1.4.0, v1.4.1); see revision_R1/README.md
-scripts/rerun_2026_09/    export of the compact per-step streams and the within-track check
-scripts/ngsim_denoise_sensitivity.py   NGSIM low-pass cutoff sweep (offline features)
-scripts/density_check.py               boundary-density estimate (Proposition 1 condition)
-```
+corrected_2026_12/        corrected naturalistic analysis: extraction, analysis, checks, figures, results
+revision_R1/Step13_CARLA_v2/   CARLA conflict harness v2 and its results per seed
+revision_R1/Step17, Step18     CARLA switching and lock-up analysis from the logged runs
+CHANGELOG.md              what was wrong in versions 1.4.1 and earlier
 
-The remaining files (`code/`, `figures/`, `Results_1/`, `scripts/revision/`, the other
-scripts in `scripts/` and result files in `results/`, `ssm_*.csv` and `pilot*.csv`) belong
-to an earlier version of the study and are kept for the record. The paper's values come
-from `scripts/final/`, and its figures are in `results/final/causal/figures/`.
+Superseded (not used in the paper):
+scripts/final/, results/final/          naturalistic analysis of versions 1.3.0 to 1.4.1
+revision_R1/ (other steps)              its additional offline analyses
+carla/, cs_{lead,cut,cross}_b.csv       CARLA harness v1 (withdrawn)
+code/, figures/, Results_1/, scripts/ (other files), results/ (other files), ssm_*.csv, pilot*.csv   earlier versions of the study
+```
 
 ## Reproducing the results
 
@@ -72,28 +55,22 @@ from `scripts/final/`, and its figures are in `results/final/causal/figures/`.
 pip install -r requirements.txt
 ```
 
-The commands, inputs and outputs are listed in `results/final/README.md`. Each results
-file records the SHA-256 of its inputs, the weights file and the script, together with
-the configuration, the bootstrap seed and the software versions.
+`corrected_2026_12/README.md` gives the commands, the inputs and outputs, and the file behind each table and figure. The main results
+files record the configuration, the bootstrap seed, the software versions and SHA-256 checksums of the inputs. The per-step streams and one
+feature package are not in this repository, so the naturalistic analysis cannot be rerun from this repository alone.
 
-## Main results (547 segments: 117 highD, 400 NGSIM, 30 Waymo)
+## Main results (396 segments: 119 highD, 247 NGSIM, 30 Waymo)
 
-- The online update holds the intervention rate near the target (mean rate deviation
-  0.0033, against 0.140 for the fixed boundary and 0.127 for periodic batch
-  recalibration); its deviation is below the fixed boundary's on all 547 segments.
-- Its mean segment-wise maximum under-protection is 0.413 against the trailing
-  reference (0.382 centered). With the clamp (N_s = 2500, m = 0.02) it is 0.143
-  (0.118), at a realized intervention rate of 0.138 against the target 0.10.
-- Mid-conflict release in multi-step TTC < 1.5 s episodes falls from 42.1% (online
-  update) to 1.5% (clamp). The clamp is not dominant: a small fixed step (gamma = 0.002)
-  and a two-sided change-point refit reach similar or lower under-protection.
-- In scripted CARLA conflicts with the v2 harness (`revision_R1/Step13_CARLA_v2`; lead
-  braking, cut-in, pedestrian crossing; 50 seeds each, 39 valid crossing seeds) and a risk
-  score without braking-raised terms, the clamp had no collision in 139 valid conflicts and
-  the online update collided in 133. With the full score the clamp stopped the vehicle
-  before the cut-in and crossing conflicts (loss of availability). The earlier 30-seed
-  v1 result (42/90 vs 0/90, `cs_*_b.csv`) is withdrawn. These are simulation results for
-  the tested scenarios, not a guarantee of collision avoidance.
+- Mid-conflict release in multi-step TTC < 1.5 s episodes falls from 52.9% (online ACI, step 0.05) to 9.6% (clamp, N_s = 2500,
+  m = 0.02), and missed episodes fall from 33.3% to 4.1%. The realized intervention rate is 10.0% for online ACI and 13.5% for the clamp (target 10%).
+- The mean segment-wise maximum under-protection against the trailing reference falls from 0.327 to 0.146.
+- The clamp does not release the fewest episodes. The slow quantile alone (7.5%), a constant threshold learned on other recordings (5.7%) and the fixed
+  boundary (5.3%) release fewer. Nearly all danger episodes come from NGSIM.
+- For DRAC > 7.5 m/s2 the clamp does not release fewer episodes than online ACI (28.1% against 26.1%), but it misses fewer (18.0% against 63.2%).
+- In scripted CARLA conflicts with the v2 harness (lead braking, cut-in, pedestrian crossing; 139 valid conflicts) and a risk score
+  without the terms that the vehicle's own braking raises, the clamp had no collision and online ACI had 133; a fixed boundary and a small step had none. With
+  the full score the clamp stopped the vehicle before every cut-in and crossing conflict. This is a loss of availability and does not show
+  that a collision was avoided. The results hold for the tested scenarios only.
 
 ## Intellectual property
 

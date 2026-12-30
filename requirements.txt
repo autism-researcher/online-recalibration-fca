@@ -6,6 +6,8 @@ statsmodels==0.14.2
 matplotlib==3.8.4
 seaborn==0.13.2
 sortedcontainers>=2.4
+numba>=0.59
+# corrected_2026_12: tested with these versions on Python 3.12 and with numpy 2.5.5, scipy 1.18.1, pandas 3.1.2, matplotlib 3.11.2 on Python 3.13
 # CARLA closed-loop study (separate Python 3.7/3.8 environment):
 #   pip install carla==0.9.13
 # Waymo ingestion (separate environment; TensorFlow dependency):

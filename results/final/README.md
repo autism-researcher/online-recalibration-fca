@@ -1,12 +1,14 @@
 # Final results for "A Safety Clamp for Adaptive Forward-Collision Avoidance in Intelligent Vehicles"
 
+**Superseded by version 1.5.0.** The results in this folder contain the data errors listed in `../../CHANGELOG.md` and must not be used. The corrected results are in `../../corrected_2026_12/`.
+
 Two runs of the same scripts (`scripts/final/`):
 
-* `causal/` - the paper's main results. Risk scores and the AEB arm's TTC come from the causal
+* `causal/` - the main results of versions 1.3.0 to 1.4.1. Risk scores and the AEB arm's TTC come from the causal
   export (`results/per_dataset/compact_causal/` in paper3_pipeline, written by
   `scripts/11_extract_causal_features.py`); the TTC/DRAC danger labels come from the offline export
   (`results/per_dataset/compact/`).
-* `offline/` - the offline-versus-causal comparison quoted in Section 6.4 (offline scores and labels).
+* `offline/` - the offline-versus-causal comparison quoted in Section 6.4 of an earlier draft (offline scores and labels).
 
 Commands (from this folder, COMPACT = paper3_pipeline/results/per_dataset):
 

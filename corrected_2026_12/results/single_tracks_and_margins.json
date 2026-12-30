@@ -1,0 +1,165 @@
+{
+ "segments": {
+  "n": 396,
+  "fixed": {
+   "episodes": 2819,
+   "missed": 109,
+   "multi": 2502,
+   "released": 132,
+   "missed_pct": 3.866619368570415,
+   "released_pct": 5.275779376498801,
+   "rate": 0.17452263374485597
+  },
+  "online": {
+   "episodes": 2819,
+   "missed": 938,
+   "multi": 2502,
+   "released": 1323,
+   "missed_pct": 33.2742107130188,
+   "released_pct": 52.87769784172662,
+   "rate": 0.10000523756079312
+  },
+  "U": {
+   "episodes": 2819,
+   "missed": 106,
+   "multi": 2502,
+   "released": 188,
+   "missed_pct": 3.7601986520042567,
+   "released_pct": 7.5139888089528375,
+   "rate": 0.11016984661429108
+  },
+  "small": {
+   "episodes": 2819,
+   "missed": 203,
+   "multi": 2502,
+   "released": 325,
+   "missed_pct": 7.201135154310039,
+   "released_pct": 12.98960831334932,
+   "rate": 0.10024822297044518
+  },
+  "clamp_m0": {
+   "episodes": 2819,
+   "missed": 85,
+   "multi": 2502,
+   "released": 196,
+   "missed_pct": 3.0152536360411495,
+   "released_pct": 7.8337330135891285,
+   "rate": 0.1633827160493827
+  },
+  "clamp_m0.01": {
+   "episodes": 2819,
+   "missed": 100,
+   "multi": 2502,
+   "released": 209,
+   "missed_pct": 3.5473572188719404,
+   "released_pct": 8.353317346123102,
+   "rate": 0.14672427983539094
+  },
+  "clamp_m0.02": {
+   "episodes": 2819,
+   "missed": 116,
+   "multi": 2502,
+   "released": 239,
+   "missed_pct": 4.114934373891451,
+   "released_pct": 9.552358113509193,
+   "rate": 0.13543621399176953
+  },
+  "clamp_m0.04": {
+   "episodes": 2819,
+   "missed": 185,
+   "multi": 2502,
+   "released": 281,
+   "missed_pct": 6.56261085491309,
+   "released_pct": 11.23101518784972,
+   "rate": 0.12114291058735503
+  }
+ },
+ "single_tracks": {
+  "n": 791,
+  "fixed": {
+   "episodes": 554,
+   "missed": 57,
+   "multi": 502,
+   "released": 39,
+   "missed_pct": 10.288808664259928,
+   "released_pct": 7.768924302788845,
+   "rate": 0.10454484138761191,
+   "missed_ci": [
+    5.746890898812889,
+    13.358778625954198
+   ],
+   "released_ci": [
+    4.926108374384237,
+    10.447761194029852
+   ]
+  },
+  "online": {
+   "episodes": 554,
+   "missed": 176,
+   "multi": 502,
+   "released": 275,
+   "missed_pct": 31.768953068592058,
+   "released_pct": 54.78087649402391,
+   "rate": 0.09837325643322471,
+   "missed_ci": [
+    26.97841726618705,
+    35.24416135881104
+   ],
+   "released_ci": [
+    50.35128805620609,
+    60.869565217391305
+   ]
+  },
+  "U": {
+   "episodes": 554,
+   "missed": 41,
+   "multi": 502,
+   "released": 46,
+   "missed_pct": 7.40072202166065,
+   "released_pct": 9.163346613545817,
+   "rate": 0.08937730078496227,
+   "missed_ci": [
+    3.658536585365854,
+    10.563471032379844
+   ],
+   "released_ci": [
+    4.870741157500319,
+    12.903225806451612
+   ]
+  },
+  "small": {
+   "episodes": 554,
+   "missed": 49,
+   "multi": 502,
+   "released": 64,
+   "missed_pct": 8.844765342960288,
+   "released_pct": 12.749003984063744,
+   "rate": 0.08879810719981925,
+   "missed_ci": [
+    5.825242718446602,
+    12.5
+   ],
+   "released_ci": [
+    9.497206703910615,
+    16.37798669562856
+   ]
+  },
+  "clamp_m0.02": {
+   "episodes": 554,
+   "missed": 62,
+   "multi": 502,
+   "released": 74,
+   "missed_pct": 11.191335740072201,
+   "released_pct": 14.741035856573705,
+   "rate": 0.12425767305847833,
+   "missed_ci": [
+    6.870229007633588,
+    13.292383335932954
+   ],
+   "released_ci": [
+    8.960573476702509,
+    19.517375897487412
+   ]
+  }
+ }
+}

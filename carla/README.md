@@ -1,13 +1,16 @@
 # CARLA closed-loop harnesses
 
+> **Not used in the paper.** These are the first CARLA harnesses. The CARLA results in the paper come from the second harness in
+> `../revision_R1/Step13_CARLA_v2/`.
+
 Two harnesses run the FCA supervisor in closed loop in CARLA 0.9.13. Both use the
 eight-feature composite risk with the frozen weights (`carla_weights.json`) and measure
 collisions with the CARLA collision sensor.
 
-- `carla_conflict_scenarios.py` runs the scripted conflicts reported in the paper
+- `carla_conflict_scenarios.py` runs the scripted conflicts of the first version of the study
   (lead braking, cut-in, pedestrian crossing). The ego is not on the Traffic Manager;
   a nominal controller holds the cruise speed and the only emergency braking comes from
-  the supervisor under test. The per-seed outputs used in the paper are
+  the supervisor under test. The outputs per seed are
   `cs_lead_b.csv`, `cs_cut_b.csv` and `cs_cross_b.csv` in the repository root.
 - `carla_fca_recalibration.py` is the earlier Traffic-Manager harness with a mid-episode
   distribution shift. `carla_conflict_scenarios.py` imports its risk and supervisor
@@ -42,7 +45,7 @@ CarlaUE4.exe -quality-level=Epic -carla-rpc-port=2000
 
 `-RenderOffScreen` gives headless runs.
 
-## 3. Scripted conflicts (paper)
+## 3. Scripted conflicts
 
 ```bash
 python carla_conflict_scenarios.py --scenario lead_brake --seeds 0-29 --out cs_lead.csv

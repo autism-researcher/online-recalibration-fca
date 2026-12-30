@@ -1,0 +1,65 @@
+{
+ "tau": 0.1,
+ "n_windows": 5000,
+ "seed": 0,
+ "highd": {
+  "n_scores": 1792507,
+  "share_values_repeated": 0.00038884088039823554,
+  "W600": {
+   "share_windows_tied": 0.0,
+   "max_tied_mass": 0.0016666666666666668,
+   "gap_order_mean": 0.0,
+   "gap_order_max": 0.0,
+   "gap_linear_mean": 0.0,
+   "gap_linear_max": 0.0
+  },
+  "W2500": {
+   "share_windows_tied": 0.0,
+   "max_tied_mass": 0.0004,
+   "gap_order_mean": 0.0,
+   "gap_order_max": 0.0,
+   "gap_linear_mean": 0.0,
+   "gap_linear_max": 0.0
+  }
+ },
+ "ngsim": {
+  "n_scores": 3717204,
+  "share_values_repeated": 0.01805765839055376,
+  "W600": {
+   "share_windows_tied": 0.0008,
+   "max_tied_mass": 0.265,
+   "gap_order_mean": 1.9666666666666673e-05,
+   "gap_order_max": 0.07,
+   "gap_linear_mean": 1.9666666666666673e-05,
+   "gap_linear_max": 0.07
+  },
+  "W2500": {
+   "share_windows_tied": 0.0,
+   "max_tied_mass": 0.0004,
+   "gap_order_mean": 0.0,
+   "gap_order_max": 0.0,
+   "gap_linear_mean": 0.0,
+   "gap_linear_max": 0.0
+  }
+ },
+ "waymo": {
+  "n_scores": 455000,
+  "share_values_repeated": 0.0,
+  "W600": {
+   "share_windows_tied": 0.0,
+   "max_tied_mass": 0.0016666666666666668,
+   "gap_order_mean": 0.0,
+   "gap_order_max": 0.0,
+   "gap_linear_mean": 0.0,
+   "gap_linear_max": 0.0
+  },
+  "W2500": {
+   "share_windows_tied": 0.0,
+   "max_tied_mass": 0.0004,
+   "gap_order_mean": 0.0,
+   "gap_order_max": 0.0,
+   "gap_linear_mean": 0.0,
+   "gap_linear_max": 0.0
+  }
+ }
+}

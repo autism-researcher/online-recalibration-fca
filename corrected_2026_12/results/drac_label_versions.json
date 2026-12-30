@@ -1,0 +1,302 @@
+{
+ "gap from the headway feature, limited to 2-60 m (first run)": {
+  "fixed": {
+   "DRAC>3.4": {
+    "episodes": 911,
+    "missed": 66,
+    "multi": 780,
+    "released": 92
+   },
+   "DRAC>7.5": {
+    "episodes": 512,
+    "missed": 36,
+    "multi": 467,
+    "released": 77
+   }
+  },
+  "online": {
+   "DRAC>3.4": {
+    "episodes": 911,
+    "missed": 357,
+    "multi": 780,
+    "released": 302
+   },
+   "DRAC>7.5": {
+    "episodes": 512,
+    "missed": 290,
+    "multi": 467,
+    "released": 121
+   }
+  },
+  "clamp": {
+   "DRAC>3.4": {
+    "episodes": 911,
+    "missed": 70,
+    "multi": 780,
+    "released": 148
+   },
+   "DRAC>7.5": {
+    "episodes": 512,
+    "missed": 52,
+    "multi": 467,
+    "released": 123
+   }
+  }
+ },
+ "recorded NGSIM gap (exploratory, withdrawn)": {
+  "fixed": {
+   "DRAC>3.4": {
+    "episodes": 680,
+    "missed": 49,
+    "multi": 526,
+    "released": 5
+   },
+   "DRAC>7.5": {
+    "episodes": 248,
+    "missed": 15,
+    "multi": 171,
+    "released": 3
+   }
+  },
+  "online": {
+   "DRAC>3.4": {
+    "episodes": 680,
+    "missed": 242,
+    "multi": 526,
+    "released": 205
+   },
+   "DRAC>7.5": {
+    "episodes": 248,
+    "missed": 131,
+    "multi": 171,
+    "released": 45
+   }
+  },
+  "clamp": {
+   "DRAC>3.4": {
+    "episodes": 680,
+    "missed": 44,
+    "multi": 526,
+    "released": 9
+   },
+   "DRAC>7.5": {
+    "episodes": 248,
+    "missed": 17,
+    "multi": 171,
+    "released": 3
+   }
+  },
+  "small_step": {
+   "DRAC>3.4": {
+    "episodes": 680,
+    "missed": 63,
+    "multi": 526,
+    "released": 20
+   },
+   "DRAC>7.5": {
+    "episodes": 248,
+    "missed": 28,
+    "multi": 171,
+    "released": 6
+   }
+  },
+  "small_step_138": {
+   "DRAC>3.4": {
+    "episodes": 680,
+    "missed": 50,
+    "multi": 526,
+    "released": 14
+   },
+   "DRAC>7.5": {
+    "episodes": 248,
+    "missed": 21,
+    "multi": 171,
+    "released": 5
+   }
+  },
+  "online_138": {
+   "DRAC>3.4": {
+    "episodes": 680,
+    "missed": 206,
+    "multi": 526,
+    "released": 209
+   },
+   "DRAC>7.5": {
+    "episodes": 248,
+    "missed": 111,
+    "multi": 171,
+    "released": 53
+   }
+  },
+  "level_ACI": {
+   "DRAC>3.4": {
+    "episodes": 680,
+    "missed": 181,
+    "multi": 526,
+    "released": 89
+   },
+   "DRAC>7.5": {
+    "episodes": 248,
+    "missed": 92,
+    "multi": 171,
+    "released": 24
+   }
+  },
+  "U_alone": {
+   "DRAC>3.4": {
+    "episodes": 680,
+    "missed": 41,
+    "multi": 526,
+    "released": 6
+   },
+   "DRAC>7.5": {
+    "episodes": 248,
+    "missed": 15,
+    "multi": 171,
+    "released": 2
+   }
+  },
+  "const_heldout": {
+   "DRAC>3.4": {
+    "episodes": 680,
+    "missed": 40,
+    "multi": 526,
+    "released": 4
+   },
+   "DRAC>7.5": {
+    "episodes": 248,
+    "missed": 16,
+    "multi": 171,
+    "released": 1
+   }
+  }
+ },
+ "gap of the TTC label (used in the paper)": {
+  "fixed": {
+   "DRAC>3.4": {
+    "episodes": 795,
+    "missed": 80,
+    "multi": 613,
+    "released": 55
+   },
+   "DRAC>7.5": {
+    "episodes": 383,
+    "missed": 47,
+    "multi": 253,
+    "released": 32
+   }
+  },
+  "online": {
+   "DRAC>3.4": {
+    "episodes": 795,
+    "missed": 316,
+    "multi": 613,
+    "released": 235
+   },
+   "DRAC>7.5": {
+    "episodes": 383,
+    "missed": 242,
+    "multi": 253,
+    "released": 66
+   }
+  },
+  "clamp": {
+   "DRAC>3.4": {
+    "episodes": 795,
+    "missed": 86,
+    "multi": 613,
+    "released": 104
+   },
+   "DRAC>7.5": {
+    "episodes": 383,
+    "missed": 69,
+    "multi": 253,
+    "released": 71
+   }
+  },
+  "small_step": {
+   "DRAC>3.4": {
+    "episodes": 795,
+    "missed": 110,
+    "multi": 613,
+    "released": 124
+   },
+   "DRAC>7.5": {
+    "episodes": 383,
+    "missed": 90,
+    "multi": 253,
+    "released": 82
+   }
+  },
+  "small_step_138": {
+   "DRAC>3.4": {
+    "episodes": 795,
+    "missed": 92,
+    "multi": 613,
+    "released": 117
+   },
+   "DRAC>7.5": {
+    "episodes": 383,
+    "missed": 81,
+    "multi": 253,
+    "released": 78
+   }
+  },
+  "online_138": {
+   "DRAC>3.4": {
+    "episodes": 795,
+    "missed": 274,
+    "multi": 613,
+    "released": 253
+   },
+   "DRAC>7.5": {
+    "episodes": 383,
+    "missed": 218,
+    "multi": 253,
+    "released": 82
+   }
+  },
+  "level_ACI": {
+   "DRAC>3.4": {
+    "episodes": 795,
+    "missed": 249,
+    "multi": 613,
+    "released": 150
+   },
+   "DRAC>7.5": {
+    "episodes": 383,
+    "missed": 188,
+    "multi": 253,
+    "released": 71
+   }
+  },
+  "U_alone": {
+   "DRAC>3.4": {
+    "episodes": 795,
+    "missed": 82,
+    "multi": 613,
+    "released": 89
+   },
+   "DRAC>7.5": {
+    "episodes": 383,
+    "missed": 64,
+    "multi": 253,
+    "released": 61
+   }
+  },
+  "const_heldout": {
+   "DRAC>3.4": {
+    "episodes": 795,
+    "missed": 74,
+    "multi": 613,
+    "released": 70
+   },
+   "DRAC>7.5": {
+    "episodes": 383,
+    "missed": 61,
+    "multi": 253,
+    "released": 40
+   }
+  }
+ }
+}

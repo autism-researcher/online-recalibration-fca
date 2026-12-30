@@ -1,9 +1,8 @@
-# Step 13 (CARLA v2) consolidated summary, for the tracker and the paper (26 Nov 2026)
-Addresses R3-5 (what the CARLA test validates) and R3-10 (AEB collisions). Replaces the v1 CARLA result
-("42 vs 0"), which must be removed from the Abstract, Contributions, Fig. 5C caption, Sec 6.5 / Table 10
-and Conclusion. Sources (all in 5_Revision_runs\Step13_CARLA_v2): design rev4 + addenda A1-A11,
-step13_freeze_record.md, step13_results.md/.json, step13_crossing_investigation.md,
-step13_cross_all50_and_B2_findings.md, brake_B1_findings.md, brake_B2_summary.csv.
+# Step 13 (CARLA harness v2): summary of the results (26 Nov 2026)
+These results replace those of the first CARLA harness (`carla/`). Sources in this folder: carla_v2_design_rev4.md and addenda
+A1-A11, step13_freeze_record.md, step13_results.md/.json, step13_crossing_investigation.md, step13_cross_all50.json,
+brake_B1_summary.json, brake_B2_summary.csv. Table 12 of the paper gives the main counts; the paper calls the exogenous score
+the reduced score.
 
 ## Design (frozen before the full run)
 - Scenarios: lead braking and cut-in (Town04), pedestrian crossing (Town01); event-first placement;
@@ -11,7 +10,7 @@ step13_cross_all50_and_B2_findings.md, brake_B1_findings.md, brake_B2_summary.cs
 - Arms: none, fixed boundary, online ACI, clamp, fixed-TTC AEB (TTC < 2 s).
 - Collisions: CARLA sensor + geometric box-overlap test; any disagreement counted as a collision.
 - 50 seeds per scenario; full risk score replicate A (primary) and B (determinism); exogenous score
-  (acceleration/jerk/steering terms removed) as a pre-registered sensitivity. 2,250 episodes, rendering off.
+  (acceleration/jerk/steering terms removed) as a pre-specified sensitivity. 2,250 episodes, rendering off.
 - Statistics: Clopper-Pearson 95% CIs; paired exact McNemar.
 
 ## Main results (collisions / seeds; "reached" = conflict onset reached)
@@ -28,16 +27,16 @@ step13_cross_all50_and_B2_findings.md, brake_B1_findings.md, brake_B2_summary.cs
 Replicate agreement (A vs B, per episode): lead 248/250, cut-in 250/250, crossing 234/250 (online varies).
 
 ## What the results show
-1. Mechanism (R3-5): the online boundary rises above the risk during the conflict and releases; it collides
-   in almost every conflict. The clamp keeps the boundary capped at U_t + m and does not release: with the
+1. Mechanism: the online boundary rises above the risk during the conflict and releases; it collides
+   in almost every conflict. The clamp keeps the boundary capped at U_t + m: with the
    exogenous score it had 0 collisions in all 139 valid conflicts and reached every one.
-2. What CARLA validates (R3-5): short transient hazards (seconds), not multi-hour drift.
-3. Limitation (must be reported): with the full score the clamp locks up before the event in cut-in and
+2. The runs test short transient hazards (seconds), not multi-hour drift.
+3. Limitation: with the full score the clamp locks up before the event in cut-in and
    crossing (reached 0/50 and 0/39). Its own braking raises the risk input (acceleration/jerk terms), the cap
-   keeps the boundary below it, and it never releases. Pre-event intervention 0.38-0.40 against tau = 0.10
+   keeps the boundary below it, and the vehicle stops and cycles at standstill. Pre-event intervention 0.38-0.40 against tau = 0.10
    (loss of availability). The fixed boundary shows a milder form (cut-in reached 36/50, crossing 12/39).
    Design rule: the closed-loop risk input must exclude signals driven by the supervisor's own action.
-4. AEB (R3-10): 5/50 low-speed impacts in lead braking at 1.9-5.9 m/s (median 3.55 m/s); TTC < 2 s is too late for
+4. AEB: 5/50 low-speed impacts in lead braking at 1.9-5.9 m/s (median 3.55 m/s); TTC < 2 s is too late for
    hard lead braking. The CARLA sensor missed these; the geometric check found them.
 5. Crossing exclusions: 11/50 seeds mechanically invalid (spawn failed 7, 40; ego stuck 4, 20, 47;
    pedestrian blocked 15, 32, 34, 45, 46; pedestrian delayed 24). Rule stated after the run, using only the
@@ -51,9 +50,5 @@ Replicate agreement (A vs B, per episode): lead 248/250, cut-in 250/250, crossin
   delay 0/0.2 s): online 160/160 collisions; clamp 10/160 and fixed 10/160 (only with brake 0.5, plus one
   0.5 m/s contact for the clamp at 5 m/s); AEB 123/160 (20/20 whenever delayed or halved; 3/20 and 0/20
   otherwise). Without the hold, clamp/fixed brake-release repeatedly near standstill (up to 61/72 cycles),
-  so the standstill hold is needed and must be described.
+  so the harness uses a standstill hold.
 - Collision sensor: misses most contacts with rendering off (all walker strikes); dual detection required.
-
-## Status
-Computations for R3-5 and R3-10: complete. Paper text (Sec 6.5, Table 10, Abstract, Contributions,
-Fig. 5C, Conclusion, limitations): to be written by the author.
